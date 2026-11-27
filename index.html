@@ -385,6 +385,18 @@
       @media (max-width: 820px) { .consult-steps { grid-template-columns: 1fr; gap: 20px; } }
       .cta-band .cta-note { margin: 22px 0 0; font-size: 13.5px; max-width: 620px; }
 
+      /* Consultation topics — what the free consultation is for */
+      .consult-topics { margin: 0 0 34px; padding: 24px 26px 22px; border: 1px solid rgba(242,239,228,.32); background: rgba(242,239,228,.06); max-width: 780px; }
+      .consult-topics-title { font-size: 12.5px; letter-spacing: .2em; font-weight: 700; color: #e9c46a; margin: 0 0 16px; }
+      .consult-topics ul { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 30px; }
+      .consult-topics li { font-size: 14.5px; line-height: 1.75; color: var(--on-green); padding-left: 22px; position: relative; }
+      .consult-topics li::before { content: "✓"; position: absolute; left: 0; top: 0; color: #e9c46a; font-weight: 700; }
+      .consult-topics li strong { font-weight: 700; }
+      .cta-band .consult-topics-note { margin: 16px 0 0; font-size: 13.5px; line-height: 1.85; color: var(--on-green-soft); max-width: none; }
+      .cta-btn-wrap { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+      .cta-btn-caption { font-size: 13px; line-height: 1.7; color: var(--on-green-soft); margin: 0; }
+      @media (max-width: 640px) { .consult-topics { padding: 20px 20px 18px; } .consult-topics ul { grid-template-columns: 1fr; gap: 8px; } }
+
       /* Worker registration (inside CTA band) */
       .cta-form { margin-top: 44px; border: 1px solid rgba(242,239,228,.35); padding: 30px 32px; max-width: 760px; }
       .cta-form h3 { margin: 0 0 12px; font-size: clamp(20px, 3vw, 25px); font-weight: 600; letter-spacing: .03em; line-height: 1.55; }
@@ -433,7 +445,7 @@
           <a href="#case">事例</a>
           <a href="#about">運営者</a>
           <a href="#partners">パートナー募集</a>
-          <a class="cta" href="mailto:feelnext.llc@gmail.com?subject=%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%81%AE%E7%94%B3%E3%81%97%E8%BE%BC%E3%81%BF%EF%BC%88%E4%BF%A1%E5%B7%9E%E3%82%A2%E3%82%B0%E3%83%AA%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%89">無料相談</a>
+          <a class="cta" href="mailto:feelnext.llc@gmail.com?subject=%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%81%AE%E7%94%B3%E3%81%97%E8%BE%BC%E3%81%BF%EF%BC%88%E4%BF%A1%E5%B7%9E%E3%82%A2%E3%82%B0%E3%83%AA%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%89">畑・農園の無料相談</a>
         </nav>
       </div>
     </header>
@@ -628,8 +640,8 @@
             <div class="step">
               <span class="step-num">STEP 0</span>
               <div>
-                <h3 class="serif">無料相談</h3>
-                <p>現状と希望のヒアリング、やりたいことの整理、長野で考えられる方向性と、次にできることの提案まで。オンライン・対面どちらでも。</p>
+                <h3 class="serif">無料相談 — 畑・農園・契約栽培について</h3>
+                <p>畑・農園を始めたい／農園を紹介してほしい／自分の農園をつくりたい／契約して作ってもらいたい／作り方・品種を選びたい／企業・地域で農園や産地との取り組みを始めたい、といった相談が対象です。現状と希望のヒアリング、やりたいことの整理、長野で考えられる方向性と、次にできることの提案まで。オンライン・対面どちらでも。</p>
                 <span class="deliv"><strong>成果物</strong>：方向性と次の一手の整理</span>
               </div>
               <div class="price"><span class="free">無料</span><small>初回30分</small></div>
@@ -984,8 +996,23 @@
               </li>
             </ol>
           </div>
+          <div class="consult-topics">
+            <p class="consult-topics-title">無料相談で相談できること — 初回30分・無料</p>
+            <ul>
+              <li><strong>畑・農園を始めたい</strong> — 借りられる場所や農園の紹介</li>
+              <li><strong>自分の農園をつくりたい</strong> — 土づくり・栽培の進め方、続ける仕組み</li>
+              <li><strong>契約して作ってもらいたい</strong> — 食べたい農作物を生産者にお願いしたい</li>
+              <li><strong>作り方・品種を選びたい</strong> — 有機栽培・自然栽培、在来種・固定種など</li>
+              <li><strong>企業・地域で始めたい</strong> — 農園づくり、産地・生産者との取り組み</li>
+              <li><strong>販売パートナーについて</strong> — 農作物を売る・届ける関わり方</li>
+            </ul>
+            <p class="consult-topics-note">どれに当てはまるか分からない場合も大丈夫です。「畑のことを相談したい」とだけ書いてお送りください。</p>
+          </div>
           <div class="cta-actions">
-            <a class="btn btn-light" href="mailto:feelnext.llc@gmail.com?subject=%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%81%AE%E7%94%B3%E3%81%97%E8%BE%BC%E3%81%BF%EF%BC%88%E4%BF%A1%E5%B7%9E%E3%82%A2%E3%82%B0%E3%83%AA%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%89&amp;body=%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A%E3%81%94%E6%89%80%E5%B1%9E%EF%BC%88%E4%BC%81%E6%A5%AD%E3%83%BB%E5%9B%A3%E4%BD%93%E5%90%8D%E3%81%AA%E3%81%A9%EF%BC%89%EF%BC%9A%0A%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%EF%BC%9A%0A%E5%B8%8C%E6%9C%9B%E3%81%AE%E9%80%A3%E7%B5%A1%E6%96%B9%E6%B3%95%EF%BC%88%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%EF%BC%8F%E5%AF%BE%E9%9D%A2%EF%BC%89%EF%BC%9A">無料相談を申し込む</a>
+            <div class="cta-btn-wrap">
+              <a class="btn btn-light" href="mailto:feelnext.llc@gmail.com?subject=%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%81%AE%E7%94%B3%E3%81%97%E8%BE%BC%E3%81%BF%EF%BC%88%E4%BF%A1%E5%B7%9E%E3%82%A2%E3%82%B0%E3%83%AA%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%89&amp;body=%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A%E3%81%94%E6%89%80%E5%B1%9E%EF%BC%88%E4%BC%81%E6%A5%AD%E3%83%BB%E5%9B%A3%E4%BD%93%E5%90%8D%E3%81%AA%E3%81%A9%EF%BC%89%EF%BC%9A%0A%E7%9B%B8%E8%AB%87%E3%81%AE%E7%A8%AE%E9%A1%9E%EF%BC%88%E7%95%91%E3%83%BB%E8%BE%B2%E5%9C%92%E3%82%92%E5%A7%8B%E3%82%81%E3%81%9F%E3%81%84%EF%BC%8F%E8%87%AA%E5%88%86%E3%81%AE%E8%BE%B2%E5%9C%92%E3%81%A5%E3%81%8F%E3%82%8A%EF%BC%8F%E5%A5%91%E7%B4%84%E3%81%97%E3%81%A6%E4%BD%9C%E3%81%A3%E3%81%A6%E3%82%82%E3%82%89%E3%81%84%E3%81%9F%E3%81%84%EF%BC%8F%E4%BD%9C%E3%82%8A%E6%96%B9%E3%83%BB%E5%93%81%E7%A8%AE%EF%BC%8F%E4%BC%81%E6%A5%AD%E3%83%BB%E5%9C%B0%E5%9F%9F%E3%81%AE%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF%EF%BC%8F%E8%B2%A9%E5%A3%B2%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%EF%BC%8F%E3%81%9D%E3%81%AE%E4%BB%96%EF%BC%89%EF%BC%9A%0A%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%EF%BC%9A%0A%E5%B8%8C%E6%9C%9B%E3%81%AE%E9%80%A3%E7%B5%A1%E6%96%B9%E6%B3%95%EF%BC%88%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%EF%BC%8F%E5%AF%BE%E9%9D%A2%EF%BC%89%EF%BC%9A">畑・農園・契約栽培の無料相談を申し込む</a>
+              <p class="cta-btn-caption">初回30分無料 ／ 畑を始めたい・農園を紹介してほしい・作ってもらいたい、など上記の相談が対象です</p>
+            </div>
             <a class="btn btn-ghost" href="mailto:feelnext.llc@gmail.com">feelnext.llc@gmail.com</a>
           </div>
           <p class="cta-note">小さな体制で回しているため、月に受けられるご相談の件数には限りがあります。お早めにどうぞ。</p>
@@ -1028,7 +1055,7 @@
     </footer>
 
     <div class="sticky-cta" id="sticky-cta">
-      <a href="mailto:feelnext.llc@gmail.com?subject=%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%81%AE%E7%94%B3%E3%81%97%E8%BE%BC%E3%81%BF%EF%BC%88%E4%BF%A1%E5%B7%9E%E3%82%A2%E3%82%B0%E3%83%AA%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%89&amp;body=%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A%E3%81%94%E6%89%80%E5%B1%9E%EF%BC%88%E4%BC%81%E6%A5%AD%E3%83%BB%E5%9B%A3%E4%BD%93%E5%90%8D%E3%81%AA%E3%81%A9%EF%BC%89%EF%BC%9A%0A%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%EF%BC%9A%0A%E5%B8%8C%E6%9C%9B%E3%81%AE%E9%80%A3%E7%B5%A1%E6%96%B9%E6%B3%95%EF%BC%88%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%EF%BC%8F%E5%AF%BE%E9%9D%A2%EF%BC%89%EF%BC%9A">無料相談を申し込む<small>初回30分 無料</small></a>
+      <a href="mailto:feelnext.llc@gmail.com?subject=%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%81%AE%E7%94%B3%E3%81%97%E8%BE%BC%E3%81%BF%EF%BC%88%E4%BF%A1%E5%B7%9E%E3%82%A2%E3%82%B0%E3%83%AA%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%89&amp;body=%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A%E3%81%94%E6%89%80%E5%B1%9E%EF%BC%88%E4%BC%81%E6%A5%AD%E3%83%BB%E5%9B%A3%E4%BD%93%E5%90%8D%E3%81%AA%E3%81%A9%EF%BC%89%EF%BC%9A%0A%E7%9B%B8%E8%AB%87%E3%81%AE%E7%A8%AE%E9%A1%9E%EF%BC%88%E7%95%91%E3%83%BB%E8%BE%B2%E5%9C%92%E3%82%92%E5%A7%8B%E3%82%81%E3%81%9F%E3%81%84%EF%BC%8F%E8%87%AA%E5%88%86%E3%81%AE%E8%BE%B2%E5%9C%92%E3%81%A5%E3%81%8F%E3%82%8A%EF%BC%8F%E5%A5%91%E7%B4%84%E3%81%97%E3%81%A6%E4%BD%9C%E3%81%A3%E3%81%A6%E3%82%82%E3%82%89%E3%81%84%E3%81%9F%E3%81%84%EF%BC%8F%E4%BD%9C%E3%82%8A%E6%96%B9%E3%83%BB%E5%93%81%E7%A8%AE%EF%BC%8F%E4%BC%81%E6%A5%AD%E3%83%BB%E5%9C%B0%E5%9F%9F%E3%81%AE%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF%EF%BC%8F%E8%B2%A9%E5%A3%B2%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%EF%BC%8F%E3%81%9D%E3%81%AE%E4%BB%96%EF%BC%89%EF%BC%9A%0A%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%EF%BC%9A%0A%E5%B8%8C%E6%9C%9B%E3%81%AE%E9%80%A3%E7%B5%A1%E6%96%B9%E6%B3%95%EF%BC%88%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%EF%BC%8F%E5%AF%BE%E9%9D%A2%EF%BC%89%EF%BC%9A">畑・農園の無料相談を申し込む<small>初回30分 無料</small></a>
     </div>
 
     <script>
@@ -1072,7 +1099,7 @@
           ".sec-head, .lead-grid > div, .photo-strip figure, .entry, .biz-note, .trend, .trend-src, " +
           ".step, .monthly, .price-notes, .case-grid > div, .case-points, .field-item, .flow-step, " +
           ".founder-grid > *, .partner-feature, .partner-role, .partner-terms, .partner-cta, .faq details, " +
-          ".cta-band h2, .consult-flow, .cta-actions, .cta-note, .cta-form, .pf-form, .quiz, .trust-item, .share-row"
+          ".cta-band h2, .consult-flow, .consult-topics, .cta-actions, .cta-note, .cta-form, .pf-form, .quiz, .trust-item, .share-row"
         );
         if (!reduced && "IntersectionObserver" in window && targets.length) {
           targets.forEach(function (el) {
