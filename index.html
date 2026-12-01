@@ -91,6 +91,42 @@
       nav.top a.cta:hover { background: rgba(242,239,228,.14); text-decoration: none; }
       @media (max-width: 760px) { nav.top a:not(.cta) { display: none; } }
 
+      /* Section jump nav — sticky bar to reach each section */
+      section[id], article[id] { scroll-margin-top: 84px; }
+      .section-nav {
+        position: sticky; top: 0; z-index: 50;
+        background: var(--bg-alt);
+        border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+        box-shadow: 0 6px 18px rgba(23,38,27,.07);
+        margin-top: 14px;
+      }
+      .section-nav-inner {
+        max-width: 1080px; margin: 0 auto; padding: 10px 24px;
+        display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center;
+      }
+      .section-nav .sn-label {
+        font-size: 11px; letter-spacing: .22em; font-weight: 700; color: var(--ink-soft);
+        margin-right: 4px; white-space: nowrap;
+      }
+      .section-nav a {
+        display: inline-flex; align-items: center; justify-content: center;
+        min-height: 40px; padding: 8px 16px; border-radius: 999px;
+        border: 1px solid var(--line); background: var(--card);
+        font-size: 13.5px; font-weight: 700; letter-spacing: .04em; line-height: 1.4;
+        text-decoration: none; color: var(--ink); white-space: nowrap;
+        transition: background-color .25s ease, color .25s ease, border-color .25s ease;
+      }
+      .section-nav a:hover { background: var(--bg-tint); border-color: var(--green-bright); color: var(--green); }
+      @media (prefers-color-scheme: dark) { .section-nav a:hover { color: var(--green-bright); } }
+      .section-nav a.sn-cta { background: var(--green); border-color: var(--green); color: var(--on-green); }
+      .section-nav a.sn-cta:hover { background: var(--green-bright); border-color: var(--green-bright); color: var(--on-green); }
+      @media (max-width: 640px) {
+        .section-nav-inner { padding: 10px 14px; gap: 6px; justify-content: flex-start; }
+        .section-nav .sn-label { width: 100%; margin: 0 0 2px 2px; }
+        .section-nav a { font-size: 12.5px; padding: 7px 13px; min-height: 38px; }
+        section[id], article[id] { scroll-margin-top: 118px; }
+      }
+
       /* Hero */
       .hero { position: relative; color: #f4f1e6; }
       .hero-photo { position: relative; height: min(86vh, 740px); min-height: 540px; overflow: hidden; background: var(--bg-deep); }
@@ -607,8 +643,25 @@
         </div>
       </div>
 
+      <!-- Section jump nav -->
+      <nav class="section-nav" aria-label="各セクションへ移動">
+        <div class="section-nav-inner">
+          <span class="sn-label">目次 — セクションへ移動</span>
+          <a href="#intro">いまの農業</a>
+          <a href="#entries">関わり方</a>
+          <a href="#price">料金</a>
+          <a href="#sanchi-support">産地サポート</a>
+          <a href="#case">事例</a>
+          <a href="#komoro">小諸集荷場</a>
+          <a href="#about">運営者</a>
+          <a href="#partners">パートナー募集</a>
+          <a href="#faq">よくある質問</a>
+          <a class="sn-cta" href="#contact">無料相談</a>
+        </div>
+      </nav>
+
       <!-- Trends / Introduction: いまの農業の立ち位置 -->
-      <section class="trend-band tight intro-trends">
+      <section class="trend-band tight intro-trends" id="intro">
         <div class="wrap">
           <div class="sec-head">
             <p class="sec-label">INTRODUCTION — いまの農業</p>
@@ -812,7 +865,7 @@
                 <div class="fc-deliv"><strong>成果物</strong><span>企画書（企画案と進め方の整理）</span></div>
               </div>
               <div class="fc-price">
-                <span class="fc-price-main">33,000円〜</span>
+                <span class="fc-price-main">55,000円〜</span>
                 <span class="fc-price-unit">税別 ／ 件</span>
               </div>
             </article>
@@ -831,7 +884,7 @@
                 <div class="fc-deliv"><strong>成果物</strong><span>連携先の選定・調整と、実施までの段取り</span></div>
               </div>
               <div class="fc-price">
-                <span class="fc-price-main">88,000円〜</span>
+                <span class="fc-price-main">110,000円〜</span>
                 <span class="fc-price-unit">税別 ／ 件</span>
               </div>
             </article>
@@ -850,7 +903,7 @@
                 <div class="fc-deliv"><strong>成果物</strong><span>実施体制とスケジュールを含むプロジェクト設計、実施までの伴走</span></div>
               </div>
               <div class="fc-price">
-                <span class="fc-price-main">165,000円〜</span>
+                <span class="fc-price-main">220,000円〜</span>
                 <span class="fc-price-unit">税別 ／ 件</span>
               </div>
             </article>
@@ -1216,7 +1269,7 @@
       </section>
 
       <!-- FAQ -->
-      <section class="tight" style="padding-top:0;">
+      <section class="tight" id="faq" style="padding-top:0;">
         <div class="wrap">
           <div class="sec-head">
             <p class="sec-label">FAQ</p>
@@ -1252,7 +1305,7 @@
       </section>
 
       <!-- CTA -->
-      <section class="cta-band">
+      <section class="cta-band" id="contact">
         <div class="wrap">
           <h2 class="serif">まずは、畑の話から。</h2>
           <p>「自分で農作物を作ってみたい」「農園を紹介してほしい」「作ってもらえる生産者を探したい」「地域で何か始めたい」— まだ具体的に決まっていない段階でも大丈夫です。今考えていることを、そのままお聞かせください。初回30分、オンライン・対面のどちらでも承ります。</p>
@@ -1325,11 +1378,16 @@
             </p>
           </div>
           <nav class="foot-nav" aria-label="フッターメニュー">
+            <a href="#intro">いまの農業</a>
             <a href="#entries">関わり方</a>
             <a href="#price">料金</a>
+            <a href="#sanchi-support">産地サポート</a>
             <a href="#case">事例</a>
+            <a href="#komoro">小諸集荷場</a>
             <a href="#about">運営者</a>
             <a href="#partners">パートナー募集</a>
+            <a href="#faq">よくある質問</a>
+            <a href="#contact">無料相談</a>
           </nav>
         </div>
         <div class="share-row">
