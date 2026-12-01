@@ -173,13 +173,14 @@
 
       /* Trends */
       .trend-band { background: var(--card); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-      .trends { display: grid; grid-template-columns: repeat(3, 1fr); gap: 44px; }
+      .trends { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
       .trend .t-num { font-size: clamp(30px, 4vw, 42px); font-weight: 600; color: var(--green); line-height: 1.2; }
       .trend .t-num small { font-size: 16px; color: var(--ink-soft); font-weight: 500; }
       .trend h3 { margin: 12px 0 8px; font-size: 16.5px; font-weight: 700; }
       .trend p { margin: 0; font-size: 13.5px; color: var(--ink-soft); line-height: 1.9; }
       .trend-src { margin-top: 36px; font-size: 12px; color: var(--ink-soft); }
-      @media (max-width: 820px) { .trends { grid-template-columns: 1fr; gap: 32px; } }
+      @media (max-width: 1020px) { .trends { grid-template-columns: repeat(2, 1fr); gap: 32px; } }
+      @media (max-width: 640px) { .trends { grid-template-columns: 1fr; gap: 32px; } }
 
       /* Pricing */
       .ladder { border-top: 1px solid var(--line); }
@@ -284,6 +285,22 @@
       .btn-gold { background: #e9c46a; color: #1e3325; }
       .btn-gold:hover { background: #f2d488; }
       @media (max-width: 760px) { .partner-feature { padding: 32px 24px; } .pf-points { grid-template-columns: 1fr; gap: 22px; } }
+
+      /* Sanchi support / Komoro collection point */
+      .support-intro { color: var(--ink-soft); font-size: 15.5px; line-height: 2.1; margin: 0 0 36px; max-width: 760px; }
+      .support-intro strong { color: var(--ink); }
+      .support-subhead { font-size: 13px; letter-spacing: .18em; font-weight: 700; color: var(--green-bright); margin: 0 0 18px; }
+      .support-box { background: var(--card); border: 1px solid var(--line); padding: 28px 30px; margin-bottom: 40px; }
+      .support-box h3 { margin: 0 0 14px; font-size: 17px; font-weight: 700; letter-spacing: .02em; }
+      .support-box p { margin: 0; font-size: 14.5px; color: var(--ink-soft); line-height: 2; }
+      .check-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 36px; }
+      .check-list li { font-size: 15px; line-height: 1.85; padding-left: 22px; position: relative; }
+      .check-list li::before { content: "—"; position: absolute; left: 0; color: var(--green-bright); }
+      @media (max-width: 700px) { .check-list { grid-template-columns: 1fr; } .support-box { padding: 24px 22px; } }
+      .support-actions { margin-top: 36px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+      .support-actions span { font-size: 13.5px; color: var(--ink-soft); }
+      .btn-outline { border: 1px solid var(--green); color: var(--green); background: transparent; }
+      .btn-outline:hover { background: var(--bg-tint); }
 
       /* FAQ */
       .faq { border-top: 1px solid var(--line); }
@@ -606,6 +623,7 @@
           <div class="sec-head">
             <p class="sec-label">CONTEXT</p>
             <h2 class="serif">作る人が減る時代に、関わり方は増えています。</h2>
+            <p>働き方は、1つに決めなくていい時代です。</p>
           </div>
           <div class="trends">
             <div class="trend">
@@ -623,8 +641,13 @@
               <h3>作り方を選ぶ人も</h3>
               <p>国内の有機食品市場規模は約2,240億円（2022年・農林水産省推計）。有機栽培や自然栽培など、作り方に関心を持って選ぶ流れも、食べる側・作る側の双方にあります。</p>
             </div>
+            <div class="trend">
+              <div class="t-num serif">約305<small> 万人</small></div>
+              <h3>副業がある人、増えています</h3>
+              <p>副業がある人は約305万人で、働く人の4.8%、5年前より60万人増えました。さらに、副業をしたい人は約493万人と、実際にしている人の1.6倍にのぼります。本業を持ちながら、別の関わり方を持つ人が広がっています。</p>
+            </div>
           </div>
-          <p class="trend-src">出典：農林水産省「農業構造動態調査」「市民農園の開設状況」「有機食品市場規模推計」より要約。</p>
+          <p class="trend-src">出典：農林水産省「農業構造動態調査」「市民農園の開設状況」「有機食品市場規模推計」、総務省『就業構造基本調査』（2022年）より要約。</p>
         </div>
       </section>
 
@@ -699,6 +722,53 @@
         </div>
       </section>
 
+      <!-- Sanchi support -->
+      <section class="alt" id="sanchi-support">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="sec-label">FOR BUSINESS — SANCHI SUPPORT</p>
+            <h2 class="serif">産地サポート（産地マネジメント）</h2>
+            <p>産地まで行くコストと時間、現地の人間が引き受けます。</p>
+          </div>
+          <p class="support-intro">仕入れや人手に困って、産地とのつながりの維持が難しくなっている企業が対象です。県内・県外どちらも対象です。東信地域はじめ長野県内なら、現地にいる人間（Feel Next／小諸集荷場）が動けます。産地との関係を、無理なく続けていくための産地マネジメントです。</p>
+          <div class="support-box card-lift">
+            <h3 class="serif">こんな困りごと、ありませんか</h3>
+            <ul class="check-list">
+              <li>仕入れ担当の不足・退職</li>
+              <li>産地を開拓する時間がない</li>
+              <li>既存の産地との関係維持が大変</li>
+              <li>必要な品目が安定して入らない</li>
+              <li>農家と直接つながりたいがきっかけがない</li>
+            </ul>
+          </div>
+          <p class="support-subhead">FEEL NEXTの役割</p>
+          <p class="support-intro">Feel Nextは、<strong>最初の接続と、関係を続けるための実務</strong>を担います。訪問の調整、現地の確認、産地・品質の確認、集荷・配送まで、現地で必要な実務を引き受けます。関係そのものは企業と農家の当事者同士で築くもので、間に入って搾り取る形にはしません。</p>
+          <p class="support-subhead">進め方 — 持ち込み型</p>
+          <div class="flow" style="margin-bottom:8px;">
+            <div class="flow-step">
+              <span class="f-num">01</span>
+              <h3>困りごとを持ち込む</h3>
+              <p>仕入れや産地とのつながりで困っていることを、まずはメールでお聞かせください。</p>
+            </div>
+            <div class="flow-step">
+              <span class="f-num">02</span>
+              <h3>できるかどうかを検討</h3>
+              <p>こちらで対応できるかどうかを検討し、可否をお返事します。</p>
+            </div>
+            <div class="flow-step">
+              <span class="f-num">03</span>
+              <h3>進め方と料金を提示</h3>
+              <p>進める場合は、進め方と料金をこちらから提示します。合意できたらスタートです。</p>
+            </div>
+          </div>
+          <div class="support-actions">
+            <a class="btn btn-green" href="mailto:feelnext.llc@gmail.com?subject=%E7%94%A3%E5%9C%B0%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AE%E7%9B%B8%E8%AB%87%EF%BC%88%E4%BF%A1%E5%B7%9E%E3%82%A2%E3%82%B0%E3%83%AA%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%89&amp;body=%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A%E3%81%94%E6%89%80%E5%B1%9E%EF%BC%88%E4%BC%81%E6%A5%AD%E3%83%BB%E5%9B%A3%E4%BD%93%E5%90%8D%E3%81%AA%E3%81%A9%EF%BC%89%EF%BC%9A%0A%E7%9B%B8%E8%AB%87%E3%81%AE%E7%A8%AE%E9%A1%9E%EF%BC%9A%E7%94%A3%E5%9C%B0%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%88%E7%94%A3%E5%9C%B0%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%EF%BC%89%0A%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%EF%BC%9A%0A%E5%B8%8C%E6%9C%9B%E3%81%AE%E9%80%A3%E7%B5%A1%E6%96%B9%E6%B3%95%EF%BC%88%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%EF%BC%8F%E5%AF%BE%E9%9D%A2%EF%BC%89%EF%BC%9A">産地サポートについて相談する</a>
+            <a class="btn btn-outline" href="sanchi-support-pamphlet.pdf" target="_blank" rel="noopener">資料（パンフレット）を見る</a>
+            <span>まずは困りごとの概要だけで大丈夫です。</span>
+          </div>
+        </div>
+      </section>
+
       <!-- Case study -->
       <section class="case-band" id="case">
         <div class="wrap">
@@ -758,6 +828,44 @@
             <div class="field-item">
               <h3>農家の暦の発信</h3>
               <p>二十四節気や月の満ち欠け、信州高原の気候に合わせた栽培の目安を、日々の発信で地域へ届けています。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Komoro collection point -->
+      <section class="alt" id="komoro">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="sec-label">FOR FARMERS — SHIPPING SUPPORT</p>
+            <h2 class="serif">小諸集荷場（出荷サポート）</h2>
+            <p>栽培に集中できる、余計な手間なしで出荷できる仕組みです。</p>
+          </div>
+          <p class="support-intro">小諸集荷場は、<strong>東信地域サポート拠点</strong>です。農家さんは栽培に集中して、農作物を届けるところまでの手間は集荷場におまかせください。少量でも大量でも対応可能です。</p>
+          <div class="field-list">
+            <div class="field-item main">
+              <h3>コンテナに入れるだけ</h3>
+              <p>農家さんは、農作物を専用折りたたみコンテナに入れるだけです。集荷場までお持ち込みください。</p>
+            </div>
+            <div class="field-item">
+              <h3>袋詰め作業はプロにおまかせ</h3>
+              <p>手間のかかる袋詰め作業はプロにおまかせください。袋詰め・パッケージ・出荷・販売まで、プロが対応します。</p>
+            </div>
+            <div class="field-item">
+              <h3>首都圏の売り場へ届ける</h3>
+              <p>東京、名古屋、大阪などの首都圏の売り場（直売所）へ農作物を届けます。少量でも大量でも対応可能です。</p>
+            </div>
+            <div class="field-item">
+              <h3>専用サイトで確認できる</h3>
+              <p>出荷管理、販売状況の確認は専用サイトからできます。今どうなっているかが、いつでも分かります。</p>
+            </div>
+            <div class="field-item">
+              <h3>買取も可能</h3>
+              <p>条件が合えば、買取も可能です。まずは品目や量をご相談ください。</p>
+            </div>
+            <div class="field-item">
+              <h3>お問い合わせはDMで</h3>
+              <p>東信地域サポート拠点＝小諸集荷場です。お問い合わせはFacebook・InstagramのDMからどうぞ。</p>
             </div>
           </div>
         </div>
@@ -1007,12 +1115,13 @@
               <li><strong>作り方・品種を選びたい</strong> — 有機栽培・自然栽培、在来種・固定種など</li>
               <li><strong>企業・地域で始めたい</strong> — 農園づくり、産地・生産者との取り組み</li>
               <li><strong>販売パートナーについて</strong> — 農作物を売る・届ける関わり方</li>
+              <li><strong>産地サポートについて</strong> — 仕入れ・産地とのつながりで困っている企業の方へ</li>
             </ul>
             <p class="consult-topics-note">どれに当てはまるか分からない場合も大丈夫です。「畑のことを相談したい」とだけ書いてお送りください。</p>
           </div>
           <div class="cta-actions">
             <div class="cta-btn-wrap">
-              <a class="btn btn-light" href="mailto:feelnext.llc@gmail.com?subject=%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%81%AE%E7%94%B3%E3%81%97%E8%BE%BC%E3%81%BF%EF%BC%88%E4%BF%A1%E5%B7%9E%E3%82%A2%E3%82%B0%E3%83%AA%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%89&amp;body=%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A%E3%81%94%E6%89%80%E5%B1%9E%EF%BC%88%E4%BC%81%E6%A5%AD%E3%83%BB%E5%9B%A3%E4%BD%93%E5%90%8D%E3%81%AA%E3%81%A9%EF%BC%89%EF%BC%9A%0A%E7%9B%B8%E8%AB%87%E3%81%AE%E7%A8%AE%E9%A1%9E%EF%BC%88%E7%95%91%E3%83%BB%E8%BE%B2%E5%9C%92%E3%82%92%E5%A7%8B%E3%82%81%E3%81%9F%E3%81%84%EF%BC%8F%E8%87%AA%E5%88%86%E3%81%AE%E8%BE%B2%E5%9C%92%E3%81%A5%E3%81%8F%E3%82%8A%EF%BC%8F%E5%A5%91%E7%B4%84%E3%81%97%E3%81%A6%E4%BD%9C%E3%81%A3%E3%81%A6%E3%82%82%E3%82%89%E3%81%84%E3%81%9F%E3%81%84%EF%BC%8F%E4%BD%9C%E3%82%8A%E6%96%B9%E3%83%BB%E5%93%81%E7%A8%AE%EF%BC%8F%E4%BC%81%E6%A5%AD%E3%83%BB%E5%9C%B0%E5%9F%9F%E3%81%AE%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF%EF%BC%8F%E8%B2%A9%E5%A3%B2%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%EF%BC%8F%E3%81%9D%E3%81%AE%E4%BB%96%EF%BC%89%EF%BC%9A%0A%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%EF%BC%9A%0A%E5%B8%8C%E6%9C%9B%E3%81%AE%E9%80%A3%E7%B5%A1%E6%96%B9%E6%B3%95%EF%BC%88%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%EF%BC%8F%E5%AF%BE%E9%9D%A2%EF%BC%89%EF%BC%9A">畑・農園・契約栽培の無料相談を申し込む</a>
+              <a class="btn btn-light" href="mailto:feelnext.llc@gmail.com?subject=%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%81%AE%E7%94%B3%E3%81%97%E8%BE%BC%E3%81%BF%EF%BC%88%E4%BF%A1%E5%B7%9E%E3%82%A2%E3%82%B0%E3%83%AA%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%89&amp;body=%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A%E3%81%94%E6%89%80%E5%B1%9E%EF%BC%88%E4%BC%81%E6%A5%AD%E3%83%BB%E5%9B%A3%E4%BD%93%E5%90%8D%E3%81%AA%E3%81%A9%EF%BC%89%EF%BC%9A%0A%E7%9B%B8%E8%AB%87%E3%81%AE%E7%A8%AE%E9%A1%9E%EF%BC%88%E7%95%91%E3%83%BB%E8%BE%B2%E5%9C%92%E3%82%92%E5%A7%8B%E3%82%81%E3%81%9F%E3%81%84%EF%BC%8F%E8%87%AA%E5%88%86%E3%81%AE%E8%BE%B2%E5%9C%92%E3%81%A5%E3%81%8F%E3%82%8A%EF%BC%8F%E5%A5%91%E7%B4%84%E3%81%97%E3%81%A6%E4%BD%9C%E3%81%A3%E3%81%A6%E3%82%82%E3%82%89%E3%81%84%E3%81%9F%E3%81%84%EF%BC%8F%E4%BD%9C%E3%82%8A%E6%96%B9%E3%83%BB%E5%93%81%E7%A8%AE%EF%BC%8F%E4%BC%81%E6%A5%AD%E3%83%BB%E5%9C%B0%E5%9F%9F%E3%81%AE%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF%EF%BC%8F%E8%B2%A9%E5%A3%B2%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%EF%BC%8F%E7%94%A3%E5%9C%B0%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%88%E7%94%A3%E5%9C%B0%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%EF%BC%89%EF%BC%8F%E3%81%9D%E3%81%AE%E4%BB%96%EF%BC%89%EF%BC%9A%0A%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%EF%BC%9A%0A%E5%B8%8C%E6%9C%9B%E3%81%AE%E9%80%A3%E7%B5%A1%E6%96%B9%E6%B3%95%EF%BC%88%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%EF%BC%8F%E5%AF%BE%E9%9D%A2%EF%BC%89%EF%BC%9A">畑・農園・契約栽培の無料相談を申し込む</a>
               <p class="cta-btn-caption">初回30分無料 ／ 畑を始めたい・農園を紹介してほしい・作ってもらいたい、など上記の相談が対象です</p>
             </div>
             <a class="btn btn-ghost" href="mailto:feelnext.llc@gmail.com">feelnext.llc@gmail.com</a>
@@ -1057,7 +1166,7 @@
     </footer>
 
     <div class="sticky-cta" id="sticky-cta">
-      <a href="mailto:feelnext.llc@gmail.com?subject=%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%81%AE%E7%94%B3%E3%81%97%E8%BE%BC%E3%81%BF%EF%BC%88%E4%BF%A1%E5%B7%9E%E3%82%A2%E3%82%B0%E3%83%AA%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%89&amp;body=%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A%E3%81%94%E6%89%80%E5%B1%9E%EF%BC%88%E4%BC%81%E6%A5%AD%E3%83%BB%E5%9B%A3%E4%BD%93%E5%90%8D%E3%81%AA%E3%81%A9%EF%BC%89%EF%BC%9A%0A%E7%9B%B8%E8%AB%87%E3%81%AE%E7%A8%AE%E9%A1%9E%EF%BC%88%E7%95%91%E3%83%BB%E8%BE%B2%E5%9C%92%E3%82%92%E5%A7%8B%E3%82%81%E3%81%9F%E3%81%84%EF%BC%8F%E8%87%AA%E5%88%86%E3%81%AE%E8%BE%B2%E5%9C%92%E3%81%A5%E3%81%8F%E3%82%8A%EF%BC%8F%E5%A5%91%E7%B4%84%E3%81%97%E3%81%A6%E4%BD%9C%E3%81%A3%E3%81%A6%E3%82%82%E3%82%89%E3%81%84%E3%81%9F%E3%81%84%EF%BC%8F%E4%BD%9C%E3%82%8A%E6%96%B9%E3%83%BB%E5%93%81%E7%A8%AE%EF%BC%8F%E4%BC%81%E6%A5%AD%E3%83%BB%E5%9C%B0%E5%9F%9F%E3%81%AE%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF%EF%BC%8F%E8%B2%A9%E5%A3%B2%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%EF%BC%8F%E3%81%9D%E3%81%AE%E4%BB%96%EF%BC%89%EF%BC%9A%0A%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%EF%BC%9A%0A%E5%B8%8C%E6%9C%9B%E3%81%AE%E9%80%A3%E7%B5%A1%E6%96%B9%E6%B3%95%EF%BC%88%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%EF%BC%8F%E5%AF%BE%E9%9D%A2%EF%BC%89%EF%BC%9A">畑・農園の無料相談を申し込む<small>初回30分 無料</small></a>
+      <a href="mailto:feelnext.llc@gmail.com?subject=%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%81%AE%E7%94%B3%E3%81%97%E8%BE%BC%E3%81%BF%EF%BC%88%E4%BF%A1%E5%B7%9E%E3%82%A2%E3%82%B0%E3%83%AA%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%89&amp;body=%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A%E3%81%94%E6%89%80%E5%B1%9E%EF%BC%88%E4%BC%81%E6%A5%AD%E3%83%BB%E5%9B%A3%E4%BD%93%E5%90%8D%E3%81%AA%E3%81%A9%EF%BC%89%EF%BC%9A%0A%E7%9B%B8%E8%AB%87%E3%81%AE%E7%A8%AE%E9%A1%9E%EF%BC%88%E7%95%91%E3%83%BB%E8%BE%B2%E5%9C%92%E3%82%92%E5%A7%8B%E3%82%81%E3%81%9F%E3%81%84%EF%BC%8F%E8%87%AA%E5%88%86%E3%81%AE%E8%BE%B2%E5%9C%92%E3%81%A5%E3%81%8F%E3%82%8A%EF%BC%8F%E5%A5%91%E7%B4%84%E3%81%97%E3%81%A6%E4%BD%9C%E3%81%A3%E3%81%A6%E3%82%82%E3%82%89%E3%81%84%E3%81%9F%E3%81%84%EF%BC%8F%E4%BD%9C%E3%82%8A%E6%96%B9%E3%83%BB%E5%93%81%E7%A8%AE%EF%BC%8F%E4%BC%81%E6%A5%AD%E3%83%BB%E5%9C%B0%E5%9F%9F%E3%81%AE%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF%EF%BC%8F%E8%B2%A9%E5%A3%B2%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%EF%BC%8F%E7%94%A3%E5%9C%B0%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%88%E7%94%A3%E5%9C%B0%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%EF%BC%89%EF%BC%8F%E3%81%9D%E3%81%AE%E4%BB%96%EF%BC%89%EF%BC%9A%0A%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%EF%BC%9A%0A%E5%B8%8C%E6%9C%9B%E3%81%AE%E9%80%A3%E7%B5%A1%E6%96%B9%E6%B3%95%EF%BC%88%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%EF%BC%8F%E5%AF%BE%E9%9D%A2%EF%BC%89%EF%BC%9A">畑・農園の無料相談を申し込む<small>初回30分 無料</small></a>
     </div>
 
     <script>
