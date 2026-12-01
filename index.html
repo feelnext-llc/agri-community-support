@@ -546,6 +546,24 @@
       nav.top a.cta { background: var(--on-green); color: var(--bg-deep); border-color: transparent; font-weight: 700; transition: background-color .25s ease; text-shadow: none; box-shadow: 0 2px 10px rgba(5,10,6,.35); }
       nav.top a.cta:hover { background: #ffffff; }
 
+      /* Side-job intro — before the sales-partner entry */
+      .sidejob-intro { grid-column: 1 / -1; background: var(--bg-tint); border-top: 3px solid var(--gold); padding: 24px 26px 20px; margin-top: 8px; }
+      .sidejob-intro-title { margin: 0 0 8px; font-size: clamp(20px, 3vw, 26px); font-weight: 700; line-height: 1.55; color: var(--green); letter-spacing: .03em; }
+      @media (prefers-color-scheme: dark) { .sidejob-intro-title { color: var(--green-bright); } }
+      .sidejob-intro p:not(.sidejob-intro-title) { margin: 0; font-size: 14.5px; color: var(--ink-soft); line-height: 1.95; max-width: 760px; }
+      .sidejob-intro p:not(.sidejob-intro-title) strong { color: var(--ink); }
+      /* Imagination lead — before the self check */
+      .quiz-imagine { margin: 0 0 14px; font-size: clamp(20px, 3vw, 27px); font-weight: 600; line-height: 1.6; color: var(--green); letter-spacing: .03em; }
+      @media (prefers-color-scheme: dark) { .quiz-imagine { color: var(--green-bright); } }
+      .quiz-imagine-sub { margin: 0 0 6px; font-size: 14.5px; color: var(--ink-soft); line-height: 1.95; max-width: 660px; }
+      /* Business / flow relationship note */
+      .flow-relation { margin: 18px 0 0; padding: 16px 20px; border: 1px solid var(--line); background: var(--bg); font-size: 13.5px; line-height: 1.9; color: var(--ink-soft); }
+      .flow-relation strong { color: var(--ink); }
+      .flow-relation a { color: var(--green-bright); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+      .sanchi-band .flow-relation { background: rgba(242,239,228,.06); border-color: rgba(242,239,228,.3); color: var(--on-green-soft); }
+      .sanchi-band .flow-relation strong { color: var(--on-green); }
+      .sanchi-band .flow-relation a { color: #e9c46a; }
+
       /* Self check quiz */
       .quiz { background: var(--card); border: 1px solid var(--line); padding: 34px 34px 30px; max-width: 760px; }
       .quiz-progress { display: flex; justify-content: space-between; align-items: baseline; font-size: 12px; letter-spacing: .18em; color: var(--ink-soft); font-weight: 700; margin-bottom: 10px; }
@@ -725,6 +743,7 @@
           <a class="sn-featured" href="#sanchi-support">産地サポート</a>
           <a href="#entries">関わり方</a>
           <a href="#price">料金</a>
+          <a href="#flow-general">進め方</a>
           <a href="#case">事例</a>
           <a href="#komoro">小諸集荷場</a>
           <a href="#about">運営者</a>
@@ -734,13 +753,13 @@
         </div>
       </nav>
 
-      <!-- Trends / Introduction: いまの農業の立ち位置 -->
+      <!-- Trends / Introduction: 農業の現状 -->
       <section class="trend-band tight intro-trends" id="intro">
         <div class="wrap">
           <div class="sec-head">
             <p class="sec-label">INTRODUCTION — いまの農業</p>
-            <h2 class="serif">まず、いまの農業の立ち位置から。</h2>
-            <p>作る人が減り、高齢化が進む一方で、自分で作りたい、作り方を選びたい、本業を持ちながら関わりたいという人は増えています。この数字が、私たちの取り組みの出発点です。</p>
+            <h2 class="serif">まずは農業の現状を確認しましょう</h2>
+            <p>農業の現在の立ち位置を確認します。作る人が減り、高齢化が進む一方で、自分で作りたい、作り方を選びたい、本業を持ちながら関わりたいという人は増えています。この数字が、私たちがサポートする取り組みの出発点です。</p>
           </div>
           <div class="trends">
             <div class="trend">
@@ -761,13 +780,13 @@
             <div class="trend">
               <div class="t-num serif">約305<small> 万人</small></div>
               <h3>副業がある人、増えています</h3>
-              <p>副業がある人は約305万人で、働く人の4.8%、5年前より60万人増えました。さらに、副業をしたい人は約493万人と、実際にしている人の1.6倍にのぼります。本業を持ちながら、別の関わり方を持つ人が広がっています。</p>
+              <p>副業がある人は約305万人で、働く人の4.8%、5年前より60万人増えました。さらに、副業をしたい人は約493万人と、実際にしている人の1.6倍にのぼります。本業を持ちながら、別の関わり方を持つ人が広がっています。農業も、副業としてとらえる時代です。</p>
             </div>
           </div>
           <p class="trend-src">出典：農林水産省「農業構造動態調査」「市民農園の開設状況」「有機食品市場規模推計」、総務省『就業構造基本調査』（2022年）より要約。</p>
           <div class="trend-bridge">
-            <p class="trend-bridge-main serif">だから、私たちはこういう取り組みをしています。</p>
-            <p class="trend-bridge-sub">作る人が減る時代だからこそ、食べる側が「選んで作る」「契約して作ってもらう」「売る・届ける側で関わる」——そんな関わり方の受け皿を用意すること。それが、信州アグリコミュニティサポートの取り組みです。</p>
+            <p class="trend-bridge-main serif">だからこそ、私たちはこういう取り組みをサポートします。</p>
+            <p class="trend-bridge-sub">作る人が減る時代だからこそ、食べる側が「選んで作る」「契約して作ってもらう」「売る・届ける側で関わる」——そんな関わり方の受け皿を用意すること。その一歩を、信州アグリコミュニティサポートがサポートします。</p>
             <span class="trend-bridge-arrow" aria-hidden="true">↓</span>
           </div>
         </div>
@@ -842,7 +861,8 @@
             </div>
           </div>
 
-          <p class="support-subhead">進め方 — 持ち込み型</p>
+          <p class="support-subhead">進め方 — 産地サポート専用（持ち込み型）</p>
+          <p style="margin:0 0 20px; font-size:14px; line-height:1.95; color:var(--on-green-soft); max-width:760px;">ここは<strong style="color:var(--on-green);">企業向け「産地サポート」だけの進め方</strong>です。農園づくりなど一般の取り組みの進め方（ページ後半の「進め方」）や、料金のSTEP 0〜3とは別に、困りごとの持ち込みから始まります。料金も、内容に応じてその都度こちらから提示します。</p>
           <div class="flow">
             <div class="flow-step">
               <span class="f-num">01</span>
@@ -860,6 +880,7 @@
               <p>進める場合は、進め方と料金をこちらから提示します。合意できたらスタートです。</p>
             </div>
           </div>
+          <p class="flow-relation"><strong>読み分けの目安：</strong>仕入れ・産地とのつながりのご相談は、この産地サポート専用の進め方で承ります。それ以外の農園づくり・プロジェクトのご相談は、<a href="#price">料金（必要性に応じて選ぶSTEP）</a>と<a href="#flow-general">一般の進め方</a>をご覧ください。どちらか分からない場合は、無料相談で一緒に振り分けます。</p>
           <div class="sanchi-actions">
             <a class="btn btn-gold" href="mailto:feelnext.llc@gmail.com?subject=%E7%94%A3%E5%9C%B0%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AE%E7%9B%B8%E8%AB%87%EF%BC%88%E4%BF%A1%E5%B7%9E%E3%82%A2%E3%82%B0%E3%83%AA%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%89&amp;body=%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A%E3%81%94%E6%89%80%E5%B1%9E%EF%BC%88%E4%BC%81%E6%A5%AD%E3%83%BB%E5%9B%A3%E4%BD%93%E5%90%8D%E3%81%AA%E3%81%A9%EF%BC%89%EF%BC%9A%0A%E7%9B%B8%E8%AB%87%E3%81%AE%E7%A8%AE%E9%A1%9E%EF%BC%9A%E7%94%A3%E5%9C%B0%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%88%E7%94%A3%E5%9C%B0%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%EF%BC%89%0A%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%EF%BC%9A%0A%E5%B8%8C%E6%9C%9B%E3%81%AE%E9%80%A3%E7%B5%A1%E6%96%B9%E6%B3%95%EF%BC%88%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%EF%BC%8F%E5%AF%BE%E9%9D%A2%EF%BC%89%EF%BC%9A">産地サポートについて相談する</a>
             <a class="btn btn-ghost-gold" href="sanchi-support-pamphlet.pdf" target="_blank" rel="noopener">資料（パンフレット）を見る</a>
@@ -873,6 +894,8 @@
         <div class="wrap">
           <div class="sec-head">
             <p class="sec-label">SELF CHECK</p>
+            <p class="quiz-imagine serif">あなたの農業への想いをイメージしてみましょう</p>
+            <p class="quiz-imagine-sub">どんな畑で、どんな作物を、どんなペースで関わりたいか。答えを決めなくて大丈夫です。まずは、ご自身の想いを思い浮かべてみてください。そのうえで、下の3つの質問にお答えください。</p>
             <h2 class="serif">3つの質問で分かる、あなたに合った関わり方</h2>
             <p>迷ったら、まずはこちら。3つの質問に答えると、5つの入口のうち、あなたに合いそうな関わり方をご案内します。</p>
           </div>
@@ -919,6 +942,10 @@
               <p class="entry-for">関心に合わせて選びたい方へ</p>
               <p class="desc">作り方や品種にも、いろいろな流れがあります。有機栽培や自然栽培に関心のある方、その土地で受け継がれてきた在来種や、採種してつないでいける固定種を育ててみたい方へ、それぞれの畑と目的に合った選択肢をご提案します。また、畑を真ん中に置いたコミュニティづくり — チームで通い、収穫し、一緒に食べる交流の場づくりも、堅い研修ではない形で組み立てられます。</p>
             </article>
+            <div class="sidejob-intro">
+              <p class="sidejob-intro-title serif">農業を副業としてとらえる。</p>
+              <p>本業を持ちながら、スキマ時間で関わる。農業は、専業だけのものではありません。<strong>売る・届ける側から関わることも、農業への関わり方のひとつ</strong>です。次の「販売パートナー」は、その入口です。</p>
+            </div>
             <article class="entry" id="entry-sales">
               <span class="num">05</span>
               <h3 class="serif">販売パートナーとして、届ける</h3>
@@ -931,7 +958,7 @@
             <span class="biz-label">FOR BUSINESS</span>
             <div>
               <h3 class="serif">企業・団体の産地との取り組みも、畑から。</h3>
-              <p>新規事業や産地・生産者との取り組み、既存の施設・農地の活かし方もご相談いただけます。入口は「研修」ではなく、まず畑に来て、生産者と話すことから。構想から実施までのコーディネートは、下記の料金のフローで承ります。仕入れや産地とのつながりで困っている企業の方は、<a href="#sanchi-support">産地サポート（産地マネジメント）</a>をご覧ください。</p>
+              <p>新規事業や産地・生産者との取り組み、既存の施設・農地の活かし方もご相談いただけます。入口は「研修」ではなく、まず畑に来て、生産者と話すことから。<strong>進め方は、内容によって2つに分かれます。</strong>仕入れや産地とのつながりで困っている企業の方は<a href="#sanchi-support">産地サポート（産地マネジメント）</a>の専用の進め方（持ち込み型）で、それ以外の農園・プロジェクトのコーディネートは、下記の<a href="#price">料金</a>と<a href="#flow-general">進め方</a>で承ります。</p>
             </div>
           </div>
         </div>
@@ -941,18 +968,18 @@
       <section id="price">
         <div class="wrap">
           <div class="sec-head">
-            <p class="sec-label">PRICE — FLOW</p>
-            <h2 class="serif">料金は、<span style="color:var(--green-bright);">流れ</span>で見ると分かりやすい。</h2>
-            <p>まずは<strong style="color:var(--ink);">無料相談（STEP 0）</strong>から始まります。そのあとは、企画 → 現地の連携 → 実施へと、前の成果を受けて次へ進むフローです。個人の小さな相談も、企業・団体のプロジェクトも、料金は案件ごとの都度払いが基本です。</p>
+            <p class="sec-label">PRICE — 必要に応じて選べます</p>
+            <h2 class="serif">料金は、それぞれの必要性に応じて。</h2>
+            <p>まずは<strong style="color:var(--ink);">無料相談（STEP 0）</strong>から始まります。STEP 1〜3は、順番にすべて進めなければならないものではありません。<strong style="color:var(--ink);">必要な段階だけを選んで</strong>ご依頼いただけます。個人の小さな相談も、企業・団体のプロジェクトも、料金は案件ごとの都度払いが基本です。下のSTEPは「進む順番」ではなく、「どんな必要性に、どの料金が対応するか」の目安としてご覧ください。</p>
           </div>
 
           <div class="price-lead-note">
             <span class="pln-badge">大切なこと</span>
-            <p>STEP 1以降は、<em>必要なところだけのご依頼もできます</em>。たとえば「企画だけ」「現地の連携先だけ」でも大丈夫です。どこから入るかは、STEP 0の無料相談で一緒に決めます。</p>
+            <p>料金は、<em>それぞれの必要性に応じて</em>決まります。STEP 1以降は、<em>必要なところだけのご依頼もできます</em>。たとえば「企画だけ」「現地の連携先だけ」でも大丈夫です。どこが必要かは、STEP 0の無料相談で一緒に決めます。</p>
           </div>
 
           <!-- Flow map: whole journey at a glance -->
-          <div class="flow-map" aria-label="ご利用の流れの全体図">
+          <div class="flow-map" aria-label="料金の全体図 — 必要な段階だけ選べます">
             <div class="fm-item is-start">
               <span class="fm-step">STEP 0</span>
               <div><span class="fm-title">無料相談</span><span class="fm-sub">方向性を決める</span></div>
@@ -960,7 +987,7 @@
             <div class="fm-arrow" aria-hidden="true"><span>→</span></div>
             <div class="fm-item">
               <span class="fm-step">STEP 1</span>
-              <div><span class="fm-title">企画・構想</span><span class="fm-sub">企画書をつくる</span></div>
+              <div><span class="fm-title">企画・構想</span><span class="fm-sub">進め方を整理する</span></div>
             </div>
             <div class="fm-arrow" aria-hidden="true"><span>→</span></div>
             <div class="fm-item">
@@ -978,6 +1005,7 @@
               <div><span class="fm-title">伴走サポート</span><span class="fm-sub">続けるなら月額で</span></div>
             </div>
           </div>
+          <p style="margin:-18px 0 28px; font-size:13.5px; color:var(--ink-soft); line-height:1.9;">※ 矢印は進み方の目安です。STEP 1〜3は、必要な段階だけを選べます（たとえば STEP 2だけ、STEP 1＋3 など）。組み合わせは無料相談で一緒に決めます。</p>
 
           <!-- Flow ladder: each step hands over to the next -->
           <div class="flow-ladder">
@@ -987,7 +1015,6 @@
                 <h3 class="serif">無料相談<span class="fc-role">まずはここから</span></h3>
                 <p class="fc-catch">畑・農園・契約栽培について、最初の一歩。</p>
                 <p class="desc">畑・農園を始めたい／農園を紹介してほしい／自分の農園をつくりたい／契約して作ってもらいたい／作り方・品種を選びたい／企業・地域で農園や産地との取り組みを始めたい、といった相談が対象です。現状と希望のヒアリング、やりたいことの整理、長野で考えられる方向性と、次にできることの提案まで。オンライン・対面どちらでも。</p>
-                <div class="fc-deliv"><strong>成果物</strong><span>方向性と次の一手の整理</span></div>
               </div>
               <div class="fc-price">
                 <span class="fc-price-main free">無料</span>
@@ -998,7 +1025,7 @@
 
             <div class="flow-connector" aria-hidden="true">
               <span class="fc-arrow">↓</span>
-              <p><span class="fc-next-label">NEXT</span>方向性が決まったら、<strong>「何を・どう進めるか」を企画書にします</strong>（STEP 1へ）</p>
+              <p><span class="fc-next-label">必要に応じて</span>方向性が決まったら、<strong>「何を・どう進めるか」を整理する企画の段階</strong>へ進めます（STEP 1）</p>
             </div>
 
             <article class="flow-card fc-1">
@@ -1007,7 +1034,6 @@
                 <h3 class="serif">企画・構想<span class="fc-role">考える</span></h3>
                 <p class="fc-catch">アイデアを、実現できる形に整理する段階です。</p>
                 <p class="desc">アイデアの整理と可能性の発掘、企画案の作成、実現方法の整理。「何から始めればいいか分からない」段階からご一緒します。</p>
-                <div class="fc-deliv"><strong>成果物</strong><span>企画書（企画案と進め方の整理）</span></div>
               </div>
               <div class="fc-price">
                 <span class="fc-price-main">55,000円〜</span>
@@ -1017,7 +1043,7 @@
 
             <div class="flow-connector" aria-hidden="true">
               <span class="fc-arrow">↓</span>
-              <p><span class="fc-next-label">NEXT</span>この<strong>企画書をもとに、現地の連携先を決めて段取りします</strong>（STEP 2へ）</p>
+              <p><span class="fc-next-label">必要に応じて</span>企画がまとまったら、<strong>現地の連携先を決めて段取りする段階</strong>へ進めます（STEP 2）</p>
             </div>
 
             <article class="flow-card fc-2">
@@ -1026,7 +1052,6 @@
                 <h3 class="serif">現地コーディネート<span class="fc-role">つなぐ</span></h3>
                 <p class="fc-catch">企画を、現地の人と場所につなぐ段階です。</p>
                 <p class="desc">農家・生産者、地域事業者、飲食店、施設との<strong>連携先の選定と調整</strong>。畑や交流先の選定など、実現に必要な現地のつなぎ役を担います。<strong>ここまでで「誰と・どこで・どう進めるか」が決まります。</strong></p>
-                <div class="fc-deliv"><strong>成果物</strong><span>連携先の選定・調整と、実施までの段取り</span></div>
               </div>
               <div class="fc-price">
                 <span class="fc-price-main">110,000円〜</span>
@@ -1036,7 +1061,7 @@
 
             <div class="flow-connector" aria-hidden="true">
               <span class="fc-arrow">↓</span>
-              <p><span class="fc-next-label">NEXT</span>連携先と段取りが決まったら、<strong>体制を作って実施まで動かします</strong>（STEP 3へ）</p>
+              <p><span class="fc-next-label">必要に応じて</span>連携先と段取りが決まったら、<strong>体制を作って実施まで動かす段階</strong>へ進めます（STEP 3）</p>
             </div>
 
             <article class="flow-card fc-3">
@@ -1045,7 +1070,6 @@
                 <h3 class="serif">プロジェクトプロデュース<span class="fc-role">動かす・伴走する</span></h3>
                 <p class="fc-catch">決まった段取りを、実施まで責任を持って進める段階です。</p>
                 <p class="desc">企画設計、関係者との調整、<strong>実行体制づくり、パートナー選定、スケジュール設計から実施までの伴走</strong>。STEP 2が「つなぐ」までなのに対し、STEP 3は<strong>「体制を作り、実際に動かして実施する」</strong>ところまで担います。</p>
-                <div class="fc-deliv"><strong>成果物</strong><span>実施体制とスケジュールを含むプロジェクト設計、実施までの伴走</span></div>
               </div>
               <div class="fc-price">
                 <span class="fc-price-main">220,000円〜</span>
@@ -1076,7 +1100,6 @@
               <h4 class="serif">現地アテンダント</h4>
               <p class="opt-when"><strong>使う場面：</strong>現地視察や実施の<strong>当日だけ</strong>、同行してほしいとき</p>
               <p class="desc">現地での同行・案内、当日の進行サポート。企画・コーディネートをご利用の方への現地サポートです（旅行手配・旅行商品の販売は行っていません）。</p>
-              <p class="opt-deliv"><strong>成果物：</strong>当日の同行・案内と進行サポート</p>
               <div class="opt-price"><span class="opt-price-main">33,000円〜</span><span class="opt-price-unit">税別 ／ 半日</span></div>
             </article>
             <article class="option-card oc-monthly card-lift">
@@ -1084,7 +1107,6 @@
               <h4 class="serif">伴走サポート</h4>
               <p class="opt-when"><strong>使う場面：</strong>STEP 3の実施後など、<strong>取り組みを続けて</strong>相談したいとき</p>
               <p class="desc">企画やプロジェクトのあとも、継続して相談したい方へ。定期的な相談と進捗の確認で、取り組みが止まらないよう伴走します。</p>
-              <p class="opt-deliv"><strong>成果物：</strong>月次の相談・進捗確認と、次の一手の提案</p>
               <div class="opt-price"><span class="opt-price-main">55,000円〜</span><span class="opt-price-unit">税別 ／ 月</span></div>
             </article>
           </div>
@@ -1199,11 +1221,12 @@
       </section>
 
       <!-- Flow -->
-      <section class="tight" style="padding-top:0;">
+      <section class="tight" id="flow-general" style="padding-top:0;">
         <div class="wrap">
           <div class="sec-head">
-            <p class="sec-label">FLOW</p>
+            <p class="sec-label">FLOW — 一般の取り組み向け</p>
             <h2 class="serif">進め方</h2>
+            <p>こちらは、<strong style="color:var(--ink);">農園の紹介・農園づくり・契約栽培など、一般の取り組みに共通する進め方</strong>です。上の<a href="#price" style="color:var(--green-bright); font-weight:700; text-decoration:underline; text-underline-offset:4px;">料金のSTEP</a>と対応しています（無料相談＝STEP 0／企画提案・お見積り＝主にSTEP 1／コーディネート・実施＝STEP 2・3）。企業向けの<strong style="color:var(--ink);">産地サポートだけは進め方が別</strong>で、<a href="#sanchi-support" style="color:var(--green-bright); font-weight:700; text-decoration:underline; text-underline-offset:4px;">産地サポートの「進め方 — 産地サポート専用（持ち込み型）」</a>をご覧ください。</p>
           </div>
           <div class="flow">
             <div class="flow-step">
