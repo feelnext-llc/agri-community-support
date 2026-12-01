@@ -118,6 +118,8 @@
       }
       .section-nav a:hover { background: var(--bg-tint); border-color: var(--green-bright); color: var(--green); }
       @media (prefers-color-scheme: dark) { .section-nav a:hover { color: var(--green-bright); } }
+      .section-nav a.sn-featured { background: #e9c46a; border-color: #e9c46a; color: #1e3325; }
+      .section-nav a.sn-featured:hover { background: #f2d488; border-color: #f2d488; color: #1e3325; }
       .section-nav a.sn-cta { background: var(--green); border-color: var(--green); color: var(--on-green); }
       .section-nav a.sn-cta:hover { background: var(--green-bright); border-color: var(--green-bright); color: var(--on-green); }
       @media (max-width: 640px) {
@@ -431,6 +433,55 @@
       .support-actions span { font-size: 13.5px; color: var(--ink-soft); }
       .btn-outline { border: 1px solid var(--green); color: var(--green); background: transparent; }
       .btn-outline:hover { background: var(--bg-tint); }
+      .biz-note p a { color: var(--green-bright); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+
+      /* Sanchi banner — flagship notice directly under the hero photos */
+      .sanchi-banner { display: flex; align-items: center; gap: 16px 26px; flex-wrap: wrap; background: #e9c46a; color: #1e3325; padding: 24px 28px; margin-top: 14px; text-decoration: none; transition: translate .25s ease, box-shadow .25s ease; }
+      @media (hover: hover) { .sanchi-banner:hover { translate: 0 -3px; box-shadow: 0 14px 30px rgba(23,38,27,.16); } }
+      .sanchi-banner .sb-label { flex: none; background: #1e3325; color: #e9c46a; font-size: 11.5px; font-weight: 700; letter-spacing: .16em; padding: 7px 14px; border-radius: 999px; }
+      .sanchi-banner .sb-main { flex: 1 1 300px; font-size: clamp(18px, 2.6vw, 23px); font-weight: 700; line-height: 1.55; letter-spacing: .02em; }
+      .sanchi-banner .sb-main small { display: block; font-size: 13.5px; font-weight: 500; line-height: 1.75; margin-top: 4px; }
+      .sanchi-banner .sb-go { flex: none; font-weight: 700; font-size: 14.5px; border: 1.5px solid #1e3325; border-radius: 999px; padding: 10px 22px; min-height: 46px; display: inline-flex; align-items: center; }
+      @media (max-width: 640px) { .sanchi-banner { padding: 20px 20px; } .sanchi-banner .sb-go { width: 100%; justify-content: center; } }
+
+      /* Sanchi support — flagship band for business */
+      .sanchi-band { background: var(--bg-deep); color: var(--on-green); border-top: 6px solid #e9c46a; }
+      .sanchi-badge { display: inline-block; margin: 0 0 22px; padding: 7px 18px; border-radius: 999px; background: #e9c46a; color: #1e3325; font-size: 13px; font-weight: 700; letter-spacing: .18em; }
+      .sanchi-band .sec-label { color: #a8c8ae; margin-bottom: 10px; }
+      .sanchi-title { margin: 0; font-weight: 700; letter-spacing: .04em; font-size: clamp(44px, 7.5vw, 76px); line-height: 1.25; color: var(--on-green); }
+      .sanchi-subtitle { margin: 18px 0 0; font-size: clamp(20px, 3.4vw, 29px); font-weight: 600; line-height: 1.7; letter-spacing: .03em; color: #e9c46a; }
+      .sanchi-lead { margin: 26px 0 0; color: var(--on-green-soft); font-size: 16.5px; line-height: 2.15; max-width: 840px; }
+      .sanchi-lead strong { color: var(--on-green); }
+      .sanchi-pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin: 48px 0 20px; }
+      .sanchi-pillar { border: 1px solid rgba(242,239,228,.28); background: rgba(242,239,228,.05); padding: 28px 26px 24px; }
+      .sanchi-pillar .sp-num { font-size: 32px; font-weight: 600; color: #e9c46a; line-height: 1.2; display: block; margin-bottom: 12px; }
+      .sanchi-pillar h3 { margin: 0 0 10px; font-size: 19px; font-weight: 700; letter-spacing: .03em; line-height: 1.55; color: var(--on-green); }
+      .sanchi-pillar h3 small { display: block; font-size: 12px; letter-spacing: .16em; color: #a8c8ae; font-weight: 700; margin-bottom: 4px; }
+      .sanchi-pillar p { margin: 0; font-size: 14px; color: var(--on-green-soft); line-height: 1.95; }
+      .sanchi-pillar p strong { color: var(--on-green); }
+      .sanchi-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 48px; }
+      .sanchi-panel { border: 1px solid rgba(242,239,228,.28); background: rgba(242,239,228,.05); padding: 30px 32px; }
+      .sanchi-panel h3 { margin: 0 0 18px; font-size: 19px; font-weight: 700; letter-spacing: .02em; color: var(--on-green); }
+      .sanchi-panel p { margin: 0; font-size: 14.5px; color: var(--on-green-soft); line-height: 2; }
+      .sanchi-panel p strong { color: var(--on-green); }
+      .sanchi-panel p + p { margin-top: 14px; }
+      .sanchi-panel .check-list { grid-template-columns: 1fr; gap: 10px; }
+      .sanchi-panel .check-list li { color: var(--on-green); font-size: 15px; }
+      .sanchi-panel .check-list li::before { color: #e9c46a; }
+      .sanchi-panel a { color: #e9c46a; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+      .sanchi-band .support-subhead { color: #a8c8ae; }
+      .sanchi-band .flow { background: transparent; border-color: rgba(242,239,228,.3); }
+      .sanchi-band .flow-step + .flow-step { border-left-color: rgba(242,239,228,.3); }
+      .sanchi-band .flow-step .f-num { color: #e9c46a; }
+      .sanchi-band .flow-step h3 { color: var(--on-green); }
+      .sanchi-band .flow-step p { color: var(--on-green-soft); }
+      .sanchi-actions { margin-top: 38px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+      .sanchi-actions .btn { min-height: 58px; padding: 16px 38px; font-size: 16.5px; }
+      .sanchi-actions span { font-size: 13.5px; color: var(--on-green-soft); }
+      .btn-ghost-gold { border: 1px solid #e9c46a; color: #e9c46a; background: transparent; }
+      .btn-ghost-gold:hover { background: rgba(233,196,106,.12); }
+      @media (max-width: 820px) { .sanchi-pillars { grid-template-columns: 1fr; } .sanchi-cols { grid-template-columns: 1fr; } .sanchi-panel { padding: 24px 22px; } }
+      @media (max-width: 700px) { .sanchi-band .flow-step + .flow-step { border-left: none; border-top: 1px solid rgba(242,239,228,.3); } }
 
       /* FAQ */
       .faq { border-top: 1px solid var(--line); }
@@ -587,6 +638,7 @@
         </a>
         <nav class="top" aria-label="ページ内メニュー">
           <a href="#entries">関わり方</a>
+          <a href="#sanchi-support" style="font-weight:700;">産地サポート</a>
           <a href="#price">料金</a>
           <a href="#case">事例</a>
           <a href="#about">運営者</a>
@@ -656,14 +708,23 @@
         </div>
       </div>
 
+      <!-- Sanchi support banner -->
+      <div class="wrap">
+        <a class="sanchi-banner" href="#sanchi-support">
+          <span class="sb-label">企業向け・主力サービス</span>
+          <span class="sb-main">産地サポート（産地マネジメント）<small>仕入れ担当の不足、産地を開拓する時間がない、産地との関係維持が大変——産地まで行くコストと時間、現地の人間が引き受けます。</small></span>
+          <span class="sb-go">産地サポートを見る →</span>
+        </a>
+      </div>
+
       <!-- Section jump nav -->
       <nav class="section-nav" aria-label="各セクションへ移動">
         <div class="section-nav-inner">
           <span class="sn-label">目次 — セクションへ移動</span>
           <a href="#intro">いまの農業</a>
+          <a class="sn-featured" href="#sanchi-support">産地サポート</a>
           <a href="#entries">関わり方</a>
           <a href="#price">料金</a>
-          <a href="#sanchi-support">産地サポート</a>
           <a href="#case">事例</a>
           <a href="#komoro">小諸集荷場</a>
           <a href="#about">運営者</a>
@@ -736,6 +797,77 @@
         </div>
       </section>
 
+      <!-- Sanchi support — flagship for business -->
+      <section class="sanchi-band" id="sanchi-support">
+        <div class="wrap">
+          <p class="sanchi-badge">企業向け ・ 主力サービス</p>
+          <p class="sec-label">FOR BUSINESS — SANCHI SUPPORT</p>
+          <h2 class="sanchi-title serif">産地サポート</h2>
+          <p class="sanchi-subtitle serif">産地マネジメント — 産地まで行くコストと時間、現地の人間が引き受けます。</p>
+          <p class="sanchi-lead">仕入れや人手に困って、産地とのつながりの維持が難しくなっている企業のためのサービスです。<strong>県内・県外どちらも対象</strong>です。東信地域はじめ長野県内なら、現地にいる人間（合同会社フィールネクスト／小諸集荷場）が動けます。産地との関係を、無理なく続けていくための産地マネジメントです。</p>
+
+          <div class="sanchi-pillars">
+            <div class="sanchi-pillar">
+              <span class="sp-num serif">01</span>
+              <h3><small>CONNECT</small>つなぐ — 最初の接続</h3>
+              <p>農家・生産者との<strong>最初の接続と、訪問の調整</strong>を担います。「農家と直接つながりたいが、きっかけがない」という段階からお手伝いします。</p>
+            </div>
+            <div class="sanchi-pillar">
+              <span class="sp-num serif">02</span>
+              <h3><small>CHECK</small>確かめる — 現地の確認</h3>
+              <p><strong>産地・品質の確認、現地の確認</strong>など、産地まで行かなければ分からない実務を、現地の人間が行います。足を運ぶコストと時間は、こちらで引き受けます。</p>
+            </div>
+            <div class="sanchi-pillar">
+              <span class="sp-num serif">03</span>
+              <h3><small>DELIVER &amp; KEEP</small>届ける・続ける — 集荷と関係維持</h3>
+              <p><strong>集荷・配送</strong>まで含め、関係を続けるための実務を引き受けます。関係そのものは企業と農家の当事者同士で築くもので、間に入って搾り取る形にはしません。</p>
+            </div>
+          </div>
+
+          <div class="sanchi-cols">
+            <div class="sanchi-panel">
+              <h3 class="serif">こんな困りごと、ありませんか</h3>
+              <ul class="check-list">
+                <li>仕入れ担当の不足・退職</li>
+                <li>産地を開拓する時間がない</li>
+                <li>既存の産地との関係維持が大変</li>
+                <li>必要な品目が安定して入らない</li>
+                <li>農家と直接つながりたいがきっかけがない</li>
+              </ul>
+            </div>
+            <div class="sanchi-panel">
+              <h3 class="serif">土台は、日々の集荷拠点事業です</h3>
+              <p>フィールネクストは、農業総合研究所の集荷拠点<strong>「小諸集荷場」（東信地域サポート拠点）</strong>を運営し、地域の農家さんの農作物を集めて、東京・名古屋・大阪など首都圏などの直売所へ届けています。</p>
+              <p>日々、産地と売り場の間を実際に動いている実務が、そのまま産地サポートの土台です。詳しくは<a href="#case">事例</a>と<a href="#komoro">小諸集荷場のご紹介</a>をご覧ください。</p>
+            </div>
+          </div>
+
+          <p class="support-subhead">進め方 — 持ち込み型</p>
+          <div class="flow">
+            <div class="flow-step">
+              <span class="f-num">01</span>
+              <h3>困りごとを持ち込む</h3>
+              <p>仕入れや産地とのつながりで困っていることを、まずはメールでお聞かせください。</p>
+            </div>
+            <div class="flow-step">
+              <span class="f-num">02</span>
+              <h3>できるかどうかを検討</h3>
+              <p>こちらで対応できるかどうかを検討し、可否をお返事します。</p>
+            </div>
+            <div class="flow-step">
+              <span class="f-num">03</span>
+              <h3>進め方と料金を提示</h3>
+              <p>進める場合は、進め方と料金をこちらから提示します。合意できたらスタートです。</p>
+            </div>
+          </div>
+          <div class="sanchi-actions">
+            <a class="btn btn-gold" href="mailto:feelnext.llc@gmail.com?subject=%E7%94%A3%E5%9C%B0%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AE%E7%9B%B8%E8%AB%87%EF%BC%88%E4%BF%A1%E5%B7%9E%E3%82%A2%E3%82%B0%E3%83%AA%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%89&amp;body=%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A%E3%81%94%E6%89%80%E5%B1%9E%EF%BC%88%E4%BC%81%E6%A5%AD%E3%83%BB%E5%9B%A3%E4%BD%93%E5%90%8D%E3%81%AA%E3%81%A9%EF%BC%89%EF%BC%9A%0A%E7%9B%B8%E8%AB%87%E3%81%AE%E7%A8%AE%E9%A1%9E%EF%BC%9A%E7%94%A3%E5%9C%B0%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%88%E7%94%A3%E5%9C%B0%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%EF%BC%89%0A%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%EF%BC%9A%0A%E5%B8%8C%E6%9C%9B%E3%81%AE%E9%80%A3%E7%B5%A1%E6%96%B9%E6%B3%95%EF%BC%88%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%EF%BC%8F%E5%AF%BE%E9%9D%A2%EF%BC%89%EF%BC%9A">産地サポートについて相談する</a>
+            <a class="btn btn-ghost-gold" href="sanchi-support-pamphlet.pdf" target="_blank" rel="noopener">資料（パンフレット）を見る</a>
+            <span>まずは困りごとの概要だけで大丈夫です。</span>
+          </div>
+        </div>
+      </section>
+
       <!-- Self check -->
       <section class="tight alt" style="padding-top:0;">
         <div class="wrap">
@@ -799,7 +931,7 @@
             <span class="biz-label">FOR BUSINESS</span>
             <div>
               <h3 class="serif">企業・団体の産地との取り組みも、畑から。</h3>
-              <p>新規事業や産地・生産者との取り組み、既存の施設・農地の活かし方もご相談いただけます。入口は「研修」ではなく、まず畑に来て、生産者と話すことから。構想から実施までのコーディネートは、下記の料金のフローで承ります。</p>
+              <p>新規事業や産地・生産者との取り組み、既存の施設・農地の活かし方もご相談いただけます。入口は「研修」ではなく、まず畑に来て、生産者と話すことから。構想から実施までのコーディネートは、下記の料金のフローで承ります。仕入れや産地とのつながりで困っている企業の方は、<a href="#sanchi-support">産地サポート（産地マネジメント）</a>をご覧ください。</p>
             </div>
           </div>
         </div>
@@ -964,76 +1096,12 @@
         </div>
       </section>
 
-      <!-- Sanchi support -->
-      <section class="alt" id="sanchi-support">
-        <div class="wrap">
-          <div class="sec-head">
-            <p class="sec-label">FOR BUSINESS — SANCHI SUPPORT</p>
-            <h2 class="serif">産地サポート（産地マネジメント）</h2>
-            <p>産地まで行くコストと時間、現地の人間が引き受けます。</p>
-          </div>
-          <p class="support-intro">仕入れや人手に困って、産地とのつながりの維持が難しくなっている企業が対象です。県内・県外どちらも対象です。東信地域はじめ長野県内なら、現地にいる人間（Feel Next／小諸集荷場）が動けます。産地との関係を、無理なく続けていくための産地マネジメントです。</p>
-          <div class="support-box card-lift">
-            <h3 class="serif">こんな困りごと、ありませんか</h3>
-            <ul class="check-list">
-              <li>仕入れ担当の不足・退職</li>
-              <li>産地を開拓する時間がない</li>
-              <li>既存の産地との関係維持が大変</li>
-              <li>必要な品目が安定して入らない</li>
-              <li>農家と直接つながりたいがきっかけがない</li>
-            </ul>
-          </div>
-          <p class="support-subhead">FEEL NEXTの役割</p>
-          <p class="support-intro">Feel Nextは、<strong>最初の接続と、関係を続けるための実務</strong>を担います。訪問の調整、現地の確認、産地・品質の確認、集荷・配送まで、現地で必要な実務を引き受けます。関係そのものは企業と農家の当事者同士で築くもので、間に入って搾り取る形にはしません。</p>
-          <p class="support-subhead">進め方 — 持ち込み型</p>
-          <div class="flow" style="margin-bottom:8px;">
-            <div class="flow-step">
-              <span class="f-num">01</span>
-              <h3>困りごとを持ち込む</h3>
-              <p>仕入れや産地とのつながりで困っていることを、まずはメールでお聞かせください。</p>
-            </div>
-            <div class="flow-step">
-              <span class="f-num">02</span>
-              <h3>できるかどうかを検討</h3>
-              <p>こちらで対応できるかどうかを検討し、可否をお返事します。</p>
-            </div>
-            <div class="flow-step">
-              <span class="f-num">03</span>
-              <h3>進め方と料金を提示</h3>
-              <p>進める場合は、進め方と料金をこちらから提示します。合意できたらスタートです。</p>
-            </div>
-          </div>
-          <div class="support-actions">
-            <a class="btn btn-green" href="mailto:feelnext.llc@gmail.com?subject=%E7%94%A3%E5%9C%B0%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AE%E7%9B%B8%E8%AB%87%EF%BC%88%E4%BF%A1%E5%B7%9E%E3%82%A2%E3%82%B0%E3%83%AA%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%89&amp;body=%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A%E3%81%94%E6%89%80%E5%B1%9E%EF%BC%88%E4%BC%81%E6%A5%AD%E3%83%BB%E5%9B%A3%E4%BD%93%E5%90%8D%E3%81%AA%E3%81%A9%EF%BC%89%EF%BC%9A%0A%E7%9B%B8%E8%AB%87%E3%81%AE%E7%A8%AE%E9%A1%9E%EF%BC%9A%E7%94%A3%E5%9C%B0%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%88%E7%94%A3%E5%9C%B0%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%EF%BC%89%0A%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%EF%BC%9A%0A%E5%B8%8C%E6%9C%9B%E3%81%AE%E9%80%A3%E7%B5%A1%E6%96%B9%E6%B3%95%EF%BC%88%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%EF%BC%8F%E5%AF%BE%E9%9D%A2%EF%BC%89%EF%BC%9A">産地サポートについて相談する</a>
-            <a class="btn btn-outline" href="sanchi-support-pamphlet.pdf" target="_blank" rel="noopener">資料（パンフレット）を見る</a>
-            <span>まずは困りごとの概要だけで大丈夫です。</span>
-          </div>
-        </div>
-      </section>
-
       <!-- Case study -->
       <section class="case-band" id="case">
         <div class="wrap">
           <div class="sec-head">
             <p class="sec-label">CASE STUDY</p>
             <h2 class="serif">事例</h2>
-          </div>
-          <div class="case-grid">
-            <div>
-              <p class="case-client">CLIENT — デザイン設計事務所 様</p>
-              <h3 class="case-title serif">既存リソースを活かした、農業関連事業の企画・提案</h3>
-              <p class="case-body">建築・デザインを手掛けながら、すでに農業分野にも取り組んでいる事業者様からのご依頼。既存の施設・農地・環境などのリソースを活かして、新しい事業展開を一緒に企画・提案しました。農業だけでなく、今ある資源からどんな新しい価値を生み出せるか、幅広い視点で整理しています。</p>
-              <p class="case-note serif">新しいものをゼロからつくるのではなく、「すでに持っているもの」を見つめ直し、組み合わせる。</p>
-            </div>
-            <ul class="case-points">
-              <li>加工施設の新たな活用方法</li>
-              <li>農地と施設を組み合わせた体験企画</li>
-              <li>収穫・調理・食をつなげた体験</li>
-              <li>イベント・交流の場としての施設活用</li>
-              <li>料理教室・ワークショップ</li>
-              <li>地域の環境を活かした体験企画</li>
-              <li>既存施設を活用した新たな事業モデル</li>
-            </ul>
           </div>
           <div class="case-grid">
             <div>
