@@ -179,6 +179,16 @@
       .trend h3 { margin: 12px 0 8px; font-size: 16.5px; font-weight: 700; }
       .trend p { margin: 0; font-size: 13.5px; color: var(--ink-soft); line-height: 1.9; }
       .trend-src { margin-top: 36px; font-size: 12px; color: var(--ink-soft); }
+      /* Trends as introduction (moved to top) */
+      .intro-trends { margin-top: 52px; }
+      .intro-trends .sec-head { margin-bottom: 44px; }
+      .intro-trends .sec-head p { max-width: 720px; }
+      .trend-bridge { margin-top: 44px; border-top: 2px solid var(--green); padding-top: 30px; text-align: left; }
+      .trend-bridge-main { margin: 0 0 12px; font-size: clamp(22px, 3.4vw, 30px); font-weight: 700; line-height: 1.55; color: var(--green); letter-spacing: .03em; }
+      @media (prefers-color-scheme: dark) { .trend-bridge-main { color: var(--green-bright); } }
+      .trend-bridge-sub { margin: 0; font-size: 15px; line-height: 2; color: var(--ink-soft); max-width: 760px; }
+      .trend-bridge-sub strong { color: var(--ink); }
+      .trend-bridge-arrow { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 50%; background: var(--green-bright); color: #fff; font-size: 17px; font-weight: 700; margin-top: 20px; }
       @media (max-width: 1020px) { .trends { grid-template-columns: repeat(2, 1fr); gap: 32px; } }
       @media (max-width: 640px) { .trends { grid-template-columns: 1fr; gap: 32px; } }
 
@@ -597,6 +607,45 @@
         </div>
       </div>
 
+      <!-- Trends / Introduction: いまの農業の立ち位置 -->
+      <section class="trend-band tight intro-trends">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="sec-label">INTRODUCTION — いまの農業</p>
+            <h2 class="serif">まず、いまの農業の立ち位置から。</h2>
+            <p>作る人が減り、高齢化が進む一方で、自分で作りたい、作り方を選びたい、本業を持ちながら関わりたいという人は増えています。この数字が、私たちの取り組みの出発点です。</p>
+          </div>
+          <div class="trends">
+            <div class="trend">
+              <div class="t-num serif"><span data-count="69.2" data-decimals="1">69.2</span><small> 歳</small></div>
+              <h3>生産者の平均年齢</h3>
+              <p>基幹的農業従事者の平均年齢は69.2歳、65歳以上が7割を超え、その数は約20年で半減しました（農林水産省）。担い手が減るなかで、食べる側がどう関わるかが問われています。</p>
+            </div>
+            <div class="trend">
+              <div class="t-num serif"><span data-count="4273">4,273</span><small> 件</small></div>
+              <h3>市民農園は、30年で約3倍に</h3>
+              <p>全国の市民農園の数（農林水産省調査）。「畑を借りる」から「体験と交流の場」へ性格が変わり、自分で農作物を作る選択をする人が増えています。企業・NPOの運営参入も増えています。</p>
+            </div>
+            <div class="trend">
+              <div class="t-num serif"><span data-count="2240">2,240</span><small> 億円</small></div>
+              <h3>作り方を選ぶ人も</h3>
+              <p>国内の有機食品市場規模は約2,240億円（2022年・農林水産省推計）。有機栽培や自然栽培など、作り方に関心を持って選ぶ流れも、食べる側・作る側の双方にあります。</p>
+            </div>
+            <div class="trend">
+              <div class="t-num serif">約305<small> 万人</small></div>
+              <h3>副業がある人、増えています</h3>
+              <p>副業がある人は約305万人で、働く人の4.8%、5年前より60万人増えました。さらに、副業をしたい人は約493万人と、実際にしている人の1.6倍にのぼります。本業を持ちながら、別の関わり方を持つ人が広がっています。</p>
+            </div>
+          </div>
+          <p class="trend-src">出典：農林水産省「農業構造動態調査」「市民農園の開設状況」「有機食品市場規模推計」、総務省『就業構造基本調査』（2022年）より要約。</p>
+          <div class="trend-bridge">
+            <p class="trend-bridge-main serif">だから、私たちはこういう取り組みをしています。</p>
+            <p class="trend-bridge-sub">作る人が減る時代だからこそ、食べる側が「選んで作る」「契約して作ってもらう」「売る・届ける側で関わる」——そんな関わり方の受け皿を用意すること。それが、信州アグリコミュニティサポートの取り組みです。</p>
+            <span class="trend-bridge-arrow" aria-hidden="true">↓</span>
+          </div>
+        </div>
+      </section>
+
       <!-- Lead / 選ぶ農業 -->
       <section>
         <div class="wrap">
@@ -687,40 +736,6 @@
               <p>新規事業や産地・生産者との取り組み、既存の施設・農地の活かし方もご相談いただけます。入口は「研修」ではなく、まず畑に来て、生産者と話すことから。構想から実施までのコーディネートは、下記の料金のフローで承ります。</p>
             </div>
           </div>
-        </div>
-      </section>
-
-      <!-- Trends -->
-      <section class="trend-band tight">
-        <div class="wrap">
-          <div class="sec-head">
-            <p class="sec-label">CONTEXT</p>
-            <h2 class="serif">作る人が減る時代に、関わり方は増えています。</h2>
-            <p>働き方は、1つに決めなくていい時代です。</p>
-          </div>
-          <div class="trends">
-            <div class="trend">
-              <div class="t-num serif"><span data-count="69.2" data-decimals="1">69.2</span><small> 歳</small></div>
-              <h3>生産者の平均年齢</h3>
-              <p>基幹的農業従事者の平均年齢は69.2歳、65歳以上が7割を超え、その数は約20年で半減しました（農林水産省）。担い手が減るなかで、食べる側がどう関わるかが問われています。</p>
-            </div>
-            <div class="trend">
-              <div class="t-num serif"><span data-count="4273">4,273</span><small> 件</small></div>
-              <h3>市民農園は、30年で約3倍に</h3>
-              <p>全国の市民農園の数（農林水産省調査）。「畑を借りる」から「体験と交流の場」へ性格が変わり、自分で農作物を作る選択をする人が増えています。企業・NPOの運営参入も増えています。</p>
-            </div>
-            <div class="trend">
-              <div class="t-num serif"><span data-count="2240">2,240</span><small> 億円</small></div>
-              <h3>作り方を選ぶ人も</h3>
-              <p>国内の有機食品市場規模は約2,240億円（2022年・農林水産省推計）。有機栽培や自然栽培など、作り方に関心を持って選ぶ流れも、食べる側・作る側の双方にあります。</p>
-            </div>
-            <div class="trend">
-              <div class="t-num serif">約305<small> 万人</small></div>
-              <h3>副業がある人、増えています</h3>
-              <p>副業がある人は約305万人で、働く人の4.8%、5年前より60万人増えました。さらに、副業をしたい人は約493万人と、実際にしている人の1.6倍にのぼります。本業を持ちながら、別の関わり方を持つ人が広がっています。</p>
-            </div>
-          </div>
-          <p class="trend-src">出典：農林水産省「農業構造動態調査」「市民農園の開設状況」「有機食品市場規模推計」、総務省『就業構造基本調査』（2022年）より要約。</p>
         </div>
       </section>
 
@@ -1368,7 +1383,7 @@
 
         /* Scroll reveal: fade-up as sections come into view */
         var targets = document.querySelectorAll(
-          ".sec-head, .lead-grid > div, .photo-strip figure, .entry, .biz-note, .trend, .trend-src, " +
+          ".sec-head, .lead-grid > div, .photo-strip figure, .entry, .biz-note, .trend, .trend-src, .trend-bridge, " +
           ".flow-card, .flow-connector, .flow-map, .price-lead-note, .diff-box, .option-card, .options-head, .price-notes, .case-grid > div, .case-points, .field-item, .flow-step, " +
           ".founder-grid > *, .partner-feature, .partner-role, .partner-terms, .partner-cta, .faq details, " +
           ".cta-band h2, .consult-flow, .consult-topics, .cta-actions, .cta-note, .cta-form, .pf-form, .quiz, .trust-item, .share-row"
