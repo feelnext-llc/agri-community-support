@@ -122,6 +122,13 @@
       .section-nav a.sn-featured:hover { background: #f2d488; border-color: #f2d488; color: #1e3325; }
       .section-nav a.sn-cta { background: var(--green); border-color: var(--green); color: var(--on-green); }
       .section-nav a.sn-cta:hover { background: var(--green-bright); border-color: var(--green-bright); color: var(--on-green); }
+      .section-nav a.sn-partner { border-color: var(--gold); color: #7a5c14; background: #fdf6e0; }
+      .section-nav a.sn-partner::after { content: "↗"; font-size: 11px; margin-left: 5px; opacity: .75; }
+      .section-nav a.sn-partner:hover { background: #f7ebc3; border-color: var(--gold); color: #7a5c14; }
+      @media (prefers-color-scheme: dark) {
+        .section-nav a.sn-partner { background: #2a2416; color: var(--gold); }
+        .section-nav a.sn-partner:hover { background: #3a3018; color: var(--gold); }
+      }
       @media (max-width: 640px) {
         .section-nav-inner { padding: 10px 14px; gap: 6px; justify-content: flex-start; }
         .section-nav .sn-label { width: 100%; margin: 0 0 2px 2px; }
@@ -480,6 +487,12 @@
       .sanchi-actions span { font-size: 13.5px; color: var(--on-green-soft); }
       .btn-ghost-gold { border: 1px solid #e9c46a; color: #e9c46a; background: transparent; }
       .btn-ghost-gold:hover { background: rgba(233,196,106,.12); }
+      .partner-note { margin-top: 36px; border: 1px solid rgba(233,196,106,.45); background: rgba(242,239,228,.06); padding: 22px 24px; display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; justify-content: space-between; }
+      .partner-note p { margin: 0; font-size: 14.5px; line-height: 1.9; color: var(--on-green-soft); flex: 1 1 320px; }
+      .partner-note p strong { color: var(--on-green); letter-spacing: .04em; }
+      .partner-note-btn { flex: none; display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 10px 22px; border: 1px solid #e9c46a; border-radius: 999px; color: #e9c46a; text-decoration: none; font-weight: 700; font-size: 14px; letter-spacing: .03em; transition: background-color .25s ease; }
+      .partner-note-btn:hover { background: rgba(233,196,106,.12); }
+      @media (max-width: 640px) { .partner-note { padding: 20px; } .partner-note-btn { width: 100%; } }
       @media (max-width: 820px) { .sanchi-pillars { grid-template-columns: 1fr; } .sanchi-cols { grid-template-columns: 1fr; } .sanchi-panel { padding: 24px 22px; } }
       @media (max-width: 700px) { .sanchi-band .flow-step + .flow-step { border-left: none; border-top: 1px solid rgba(242,239,228,.3); } }
 
@@ -741,6 +754,7 @@
           <span class="sn-label">目次 — セクションへ移動</span>
           <a href="#intro">いまの農業</a>
           <a class="sn-featured" href="#sanchi-support">産地サポート</a>
+          <a class="sn-partner" href="partner.html">企業様へ</a>
           <a href="#entries">関わり方</a>
           <a href="#price">料金</a>
           <a href="#flow-general">進め方</a>
@@ -885,6 +899,10 @@
             <a class="btn btn-gold" href="mailto:feelnext.llc@gmail.com?subject=%E7%94%A3%E5%9C%B0%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AE%E7%9B%B8%E8%AB%87%EF%BC%88%E4%BF%A1%E5%B7%9E%E3%82%A2%E3%82%B0%E3%83%AA%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%89&amp;body=%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A%E3%81%94%E6%89%80%E5%B1%9E%EF%BC%88%E4%BC%81%E6%A5%AD%E3%83%BB%E5%9B%A3%E4%BD%93%E5%90%8D%E3%81%AA%E3%81%A9%EF%BC%89%EF%BC%9A%0A%E7%9B%B8%E8%AB%87%E3%81%AE%E7%A8%AE%E9%A1%9E%EF%BC%9A%E7%94%A3%E5%9C%B0%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%88%E7%94%A3%E5%9C%B0%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%EF%BC%89%0A%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%EF%BC%9A%0A%E5%B8%8C%E6%9C%9B%E3%81%AE%E9%80%A3%E7%B5%A1%E6%96%B9%E6%B3%95%EF%BC%88%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%EF%BC%8F%E5%AF%BE%E9%9D%A2%EF%BC%89%EF%BC%9A">産地サポートについて相談する</a>
             <a class="btn btn-ghost-gold" href="sanchi-support-pamphlet.pdf" target="_blank" rel="noopener">資料（パンフレット）を見る</a>
             <span>まずは困りごとの概要だけで大丈夫です。</span>
+          </div>
+          <div class="partner-note">
+            <p><strong>企業様へ</strong> — 長野県・東信の農産物の仕入れについては、こちらのご案内をご覧ください。</p>
+            <a class="partner-note-btn" href="partner.html">仕入れのご案内（企業様へ）</a>
           </div>
         </div>
       </section>
