@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="感性農作のプログラム「リフレクティビティ」の法人・団体プランのご案内。企業の福利厚生や研修に、畑の作業そのものを楽しむ時間を。開催は平日、10名まで55,000円（税込）。" />
+    <link rel="icon" href="data:," />
+    <title>法人・団体プランのご案内｜リフレクティビティ（感性農作）</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --green-900: #173324;
+        --green-800: #1e4030;
+        --green-700: #27543f;
+        --green-100: #e7efe8;
+        --green-050: #f2f6f1;
+        --gold: #b98f2e;
+        --gold-soft: #d9b45c;
+        --ink: #23281f;
+        --ink-soft: #4c5346;
+        --line: #d5ddd2;
+        --bg: #fbfcf9;
+        --surface: #ffffff;
+        --surface-alt: #f4f7f2;
+        --header-bg: #173324;
+        --header-ink: #f3f1e6;
+        --header-sub: #c9d4c4;
+        --btn-bg: #1e4030;
+        --btn-ink: #ffffff;
+        --shadow: 0 1px 3px rgba(23, 51, 36, 0.10), 0 8px 24px rgba(23, 51, 36, 0.06);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --green-900: #0e2418;
+          --green-800: #14301f;
+          --green-700: #1d4530;
+          --green-100: #1c3325;
+          --green-050: #16281c;
+          --gold: #d9b45c;
+          --gold-soft: #e3c87e;
+          --ink: #e9ede4;
+          --ink-soft: #b7bfb0;
+          --line: #33463a;
+          --bg: #101711;
+          --surface: #18231a;
+          --surface-alt: #1d2b20;
+          --header-bg: #0e2418;
+          --header-ink: #f3f1e6;
+          --header-sub: #aebfa9;
+          --btn-bg: #d9b45c;
+          --btn-ink: #173324;
+          --shadow: 0 1px 3px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.3);
+        }
+      }
+
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+        font-size: 16px;
+        line-height: 1.85;
+        letter-spacing: 0.01em;
+      }
+      a { color: var(--green-700); }
+      @media (prefers-color-scheme: dark) {
+        a { color: var(--gold-soft); }
+      }
+
+      /* ---------- Header ---------- */
+      .site-header {
+        background: var(--header-bg);
+        color: var(--header-ink);
+        border-bottom: 3px solid var(--gold);
+      }
+      .site-header-inner {
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 18px 20px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px 16px;
+      }
+      .site-name {
+        font-family: "Noto Serif JP", "Hiragino Mincho ProN", serif;
+        font-weight: 700;
+        font-size: 1.05rem;
+        line-height: 1.4;
+      }
+      .site-name small {
+        display: block;
+        font-family: "Noto Sans JP", sans-serif;
+        font-weight: 400;
+        font-size: 0.78rem;
+        color: var(--header-sub);
+        letter-spacing: 0.08em;
+      }
+      .site-header a.top-link {
+        color: var(--header-ink);
+        text-decoration: none;
+        font-size: 0.85rem;
+        border: 1px solid rgba(243, 241, 230, 0.45);
+        border-radius: 4px;
+        padding: 8px 14px;
+        min-height: 36px;
+        display: inline-flex;
+        align-items: center;
+      }
+      .site-header a.top-link:hover { border-color: var(--gold-soft); color: var(--gold-soft); }
+
+      /* ---------- Layout ---------- */
+      main {
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 0 20px 24px;
+      }
+      section { margin-top: 52px; }
+      section:first-of-type { margin-top: 0; }
+
+      /* ---------- Hero ---------- */
+      .hero { padding-top: 44px; }
+      .hero .audience {
+        display: inline-block;
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        color: var(--gold);
+        border: 1px solid var(--gold);
+        border-radius: 999px;
+        padding: 4px 14px;
+        margin: 0 0 18px;
+      }
+      h1 {
+        font-family: "Noto Serif JP", "Hiragino Mincho ProN", serif;
+        font-weight: 700;
+        font-size: clamp(1.65rem, 5.6vw, 2.3rem);
+        line-height: 1.45;
+        margin: 0 0 20px;
+        color: var(--ink);
+      }
+      .lead {
+        font-size: 1.02rem;
+        color: var(--ink-soft);
+        margin: 0;
+        max-width: 40em;
+      }
+      .lead strong { color: var(--ink); font-weight: 700; }
+      .lp-link {
+        margin-top: 18px;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-weight: 700;
+        font-size: 0.92rem;
+        text-decoration: none;
+        border-bottom: 1px solid currentColor;
+        padding-bottom: 2px;
+        min-height: 32px;
+      }
+
+      /* ---------- Section headings ---------- */
+      h2 {
+        font-family: "Noto Serif JP", "Hiragino Mincho ProN", serif;
+        font-weight: 700;
+        font-size: 1.35rem;
+        line-height: 1.5;
+        margin: 0 0 6px;
+        padding-bottom: 10px;
+        border-bottom: 2px solid var(--green-800);
+        position: relative;
+      }
+      @media (prefers-color-scheme: dark) {
+        h2 { border-bottom-color: var(--gold); }
+      }
+      .section-lead { color: var(--ink-soft); margin: 12px 0 20px; font-size: 0.97rem; }
+      .note { font-size: 0.88rem; color: var(--ink-soft); margin: 12px 2px 0; }
+
+      /* ---------- Plan table ---------- */
+      .plan-table { width: 100%; border-collapse: collapse; font-size: 0.97rem; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; box-shadow: var(--shadow); }
+      .plan-table th, .plan-table td {
+        padding: 14px 16px;
+        text-align: left;
+        vertical-align: top;
+        border-bottom: 1px solid var(--line);
+      }
+      .plan-table th {
+        width: 30%;
+        font-weight: 700;
+        color: var(--ink-soft);
+        white-space: nowrap;
+        padding-right: 16px;
+      }
+      .plan-table tr:last-child th, .plan-table tr:last-child td { border-bottom: none; }
+      .plan-table .price { font-weight: 700; }
+
+      /* ---------- Steps ---------- */
+      .steps { list-style: none; margin: 0; padding: 0; counter-reset: step; }
+      .steps li {
+        display: flex;
+        gap: 16px;
+        align-items: flex-start;
+        padding: 18px 0;
+      }
+      .steps li + li { border-top: 1px dashed var(--line); }
+      .step-badge {
+        flex: none;
+        width: 52px;
+        text-align: center;
+      }
+      .step-badge .step-no {
+        display: block;
+        font-size: 0.68rem;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        color: var(--gold);
+      }
+      .step-badge .step-num {
+        font-family: "Noto Serif JP", serif;
+        font-size: 1.6rem;
+        font-weight: 700;
+        color: var(--green-800);
+        line-height: 1.2;
+      }
+      @media (prefers-color-scheme: dark) {
+        .step-badge .step-num { color: var(--gold-soft); }
+      }
+      .steps h3 { margin: 2px 0 4px; font-size: 1.05rem; font-weight: 700; }
+      .steps p { margin: 0; color: var(--ink-soft); font-size: 0.95rem; }
+
+      /* ---------- Contact ---------- */
+      .contact-box {
+        background: var(--green-800);
+        color: #f3f1e6;
+        border-radius: 10px;
+        padding: 32px 24px;
+        text-align: center;
+      }
+      .contact-box h2 {
+        color: #f3f1e6;
+        border-bottom: none;
+        padding-bottom: 0;
+        margin-bottom: 10px;
+      }
+      .contact-box p { color: #d8dfd2; margin: 0 auto 22px; max-width: 34em; font-size: 0.97rem; }
+      .form-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        background: var(--gold);
+        color: #173324;
+        font-weight: 700;
+        font-size: 1.02rem;
+        text-decoration: none;
+        border-radius: 6px;
+        padding: 14px 30px;
+        min-height: 52px;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+      }
+      .form-btn:hover { background: var(--gold-soft); }
+      .contact-box .mail-addr { margin: 16px 0 0; font-size: 0.88rem; color: #b9c6b2; }
+      .contact-box .mail-addr a { color: #e9e4cd; }
+
+      /* ---------- Company ---------- */
+      .company-table { width: 100%; border-collapse: collapse; font-size: 0.97rem; }
+      .company-table th, .company-table td {
+        padding: 12px 6px;
+        text-align: left;
+        vertical-align: top;
+        border-bottom: 1px solid var(--line);
+      }
+      .company-table th {
+        width: 30%;
+        font-weight: 700;
+        color: var(--ink-soft);
+        white-space: nowrap;
+        padding-right: 16px;
+      }
+      .company-table tr:last-child th, .company-table tr:last-child td { border-bottom: none; }
+
+      /* ---------- Footer ---------- */
+      footer {
+        margin-top: 64px;
+        border-top: 1px solid var(--line);
+        background: var(--surface-alt);
+      }
+      .footer-inner {
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 28px 20px 36px;
+        text-align: center;
+      }
+      .footer-inner a.back {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 700;
+        text-decoration: none;
+        min-height: 40px;
+        padding: 6px 10px;
+      }
+      .footer-inner p { margin: 14px 0 0; font-size: 0.82rem; color: var(--ink-soft); }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header-inner">
+        <div class="site-name">
+          信州アグリコミュニティサポート
+          <small>合同会社フィールネクスト</small>
+        </div>
+        <a class="top-link" href="https://feelnext-llc.github.io/agri-community-support/">トップページへ</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- 見出し・リード -->
+      <section class="hero">
+        <p class="audience">企業・団体様へ</p>
+        <h1>畑時間「リフレクティビティ」<br />法人・団体プランのご案内</h1>
+        <p class="lead">
+          直営農場「感性農作」のプログラム<strong>「リフレクティビティ」</strong>を、企業の福利厚生や研修の機会としてご利用いただくプランです。畑の作業そのものを楽しむ時間です。汗をかき、土と作物に没頭するひとときを、貴社の皆さまへ。会場は、御代田町、佐久市、小諸市の畑です。
+        </p>
+        <a class="lp-link" href="https://muse.ai/s/rihurekuteibiteilp-cm6xnxwxh75djxi/YXiY7JehGoOx8mXslizXG650NILbJeZW0acQsQPsLwU" target="_blank" rel="noopener">リフレクティビティの詳しい紹介はこちら
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg>
+        </a>
+      </section>
+
+      <!-- プランの内容 -->
+      <section aria-labelledby="plan-heading">
+        <h2 id="plan-heading">プランの内容</h2>
+        <p class="section-lead">法人・団体プランは、平日の開催が基本です。</p>
+        <table class="plan-table">
+          <tbody>
+            <tr><th scope="row">開催日</th><td>平日（日程はご相談のうえ調整します）</td></tr>
+            <tr><th scope="row">時間</th><td>1回 2〜3時間（早朝の開始が基本です。開始時間は季節の目安として、夏6時ごろ・春と秋7時ごろ・11月ごろは霜が溶けてから9時ごろ。天候や畑の状態により前後する場合があります）</td></tr>
+            <tr><th scope="row">会場</th><td>御代田町、佐久市、小諸市の畑（直営農場「感性農作」ほか）</td></tr>
+            <tr><th scope="row">料金</th><td><span class="price">1回 55,000円（税込）〜</span>（10名まで）。11名からは、1名あたり5,500円（税込）の追加となります</td></tr>
+            <tr><th scope="row">内容</th><td>種まき、苗の植え付け、栽培管理、収穫など、その時期の畑の作業を行います。その日に収穫できそうなものはお持ち帰りいただけます</td></tr>
+            <tr><th scope="row">中止の場合</th><td>台風・警報級の荒天など、当社が中止と判断した場合は、別日への振替で対応します</td></tr>
+          </tbody>
+        </table>
+        <p class="note">※ 研修の一環としてご利用の場合など、内容のご相談も承ります。</p>
+      </section>
+
+      <!-- お申し込みの流れ -->
+      <section aria-labelledby="flow-heading">
+        <h2 id="flow-heading">お申し込みの流れ</h2>
+        <ol class="steps">
+          <li>
+            <div class="step-badge"><span class="step-no">STEP</span><span class="step-num">1</span></div>
+            <div>
+              <h3>フォームからお申し込み</h3>
+              <p>下記のお申し込みフォームに、ご希望日（第2希望まで）、参加人数などをご記入ください。</p>
+            </div>
+          </li>
+          <li>
+            <div class="step-badge"><span class="step-no">STEP</span><span class="step-num">2</span></div>
+            <div>
+              <h3>日程とお見積もりのご連絡</h3>
+              <p>内容を確認のうえ、当社より日程の調整とお見積もりをご連絡します。</p>
+            </div>
+          </li>
+          <li>
+            <div class="step-badge"><span class="step-no">STEP</span><span class="step-num">3</span></div>
+            <div>
+              <h3>ご確認・確定</h3>
+              <p>日程とお見積もりにご了承いただけましたら、実施が確定します。請求書をお送りします。</p>
+            </div>
+          </li>
+          <li>
+            <div class="step-badge"><span class="step-no">STEP</span><span class="step-num">4</span></div>
+            <div>
+              <h3>当日の実施</h3>
+              <p>畑でお待ちしています。当日の開始時間は、事前にご案内します。</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- お申し込み -->
+      <section aria-labelledby="contact-heading">
+        <div class="contact-box">
+          <h2 id="contact-heading">お申し込み</h2>
+          <p>専用フォームからお申し込みください。フォームの送信だけではお申し込みは確定しません。内容を確認のうえ、当社よりご連絡いたします。</p>
+          <a class="form-btn" href="https://docs.google.com/forms/d/e/1FAIpQLScnbYfZSGJ30oAA4VAEANRC5t1uR9KLAa6SaZWyqdsBo6rVrA/viewform" target="_blank" rel="noopener">法人・団体プラン お申し込みフォームへ</a>
+          <p class="mail-addr">メールでのご相談：<a href="mailto:feelnext.llc@gmail.com?subject=%E6%B3%95%E4%BA%BA%E3%83%BB%E5%9B%A3%E4%BD%93%E3%83%97%E3%83%A9%E3%83%B3%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87">feelnext.llc@gmail.com</a></p>
+        </div>
+      </section>
+
+      <!-- 会社概要 -->
+      <section aria-labelledby="company-heading">
+        <h2 id="company-heading">会社概要</h2>
+        <table class="company-table">
+          <tbody>
+            <tr><th scope="row">会社名</th><td>合同会社フィールネクスト</td></tr>
+            <tr><th scope="row">所在地</th><td>長野県小諸市</td></tr>
+            <tr><th scope="row">代表</th><td>小林大二</td></tr>
+            <tr><th scope="row">事業内容</th><td>肥料販売・栽培サポート、農産物販売・販路開拓（農業関連事業20年）</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <a class="back" href="https://feelnext-llc.github.io/agri-community-support/">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+          信州アグリコミュニティサポート トップページへ戻る
+        </a>
+        <p>合同会社フィールネクスト（長野県小諸市）</p>
+      </div>
+    </footer>
+  </body>
+</html>
