@@ -298,6 +298,25 @@
       .way-thumb { width: 180px; margin: 0 0 20px; }
       .way-thumb img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 
+      /* Sales partner emphasis */
+      .partner-callout { margin-top: 28px; background: var(--bg-deep); color: var(--on-green); padding: 28px 26px 26px; }
+      .partner-callout .pc-label { font-size: 11px; letter-spacing: .22em; font-weight: 700; color: var(--on-green-soft); margin: 0 0 10px; }
+      .partner-callout h3 { margin: 0 0 12px; font-size: 21px; line-height: 1.55; letter-spacing: .03em; font-weight: 600; }
+      .partner-callout p.pc-desc { margin: 0 0 20px; font-size: 14.5px; line-height: 1.95; color: var(--on-green-soft); }
+      .partner-callout p.pc-desc strong { color: var(--on-green); }
+      .btn-light { background: var(--on-green); color: var(--bg-deep); }
+      .btn-light:hover { background: #ffffff; }
+      @media (prefers-color-scheme: dark) { .btn-light:hover { background: #ffffff; color: #1e3325; } }
+      .partner-callout .btn { width: 100%; }
+      .partner-feature { margin-top: 48px; background: var(--bg-deep); color: var(--on-green); padding: 44px 42px; scroll-margin-top: 96px; }
+      .partner-feature .pf-label { font-size: 12px; letter-spacing: .24em; font-weight: 700; color: var(--on-green-soft); margin: 0 0 14px; }
+      .partner-feature h3 { margin: 0 0 16px; font-size: clamp(23px, 3.4vw, 30px); font-weight: 600; letter-spacing: .03em; line-height: 1.5; }
+      .partner-feature p { margin: 0 0 16px; font-size: 15.5px; line-height: 2.05; color: var(--on-green-soft); max-width: 760px; }
+      .partner-feature p strong { color: var(--on-green); }
+      .partner-ways { list-style: none; margin: 22px 0 28px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+      .partner-ways li { border: 1px solid rgba(242,239,228,.38); border-radius: 999px; padding: 6px 14px; font-size: 13.5px; font-weight: 700; letter-spacing: .04em; color: var(--on-green); line-height: 1.6; }
+      @media (max-width: 640px) { .partner-feature { padding: 32px 24px; } .partner-feature .btn { width: 100%; } .partner-callout { padding: 24px 20px 22px; } }
+
       /* Tsunagu block */
       .tsunagu-box { margin-top: 56px; background: var(--bg-tint); padding: 40px 42px; scroll-margin-top: 96px; }
       .tsunagu-box .tb-label { font-size: 12px; letter-spacing: .24em; font-weight: 700; color: var(--green-bright); margin: 0 0 12px; }
@@ -464,6 +483,12 @@
                   <li><a href="#/business/sanchi">産地サポート（企業様へ）</a></li>
                   <li><a href="#/business/tsunagu">出品・販売パートナーの相談窓口</a></li>
                 </ul>
+                <div class="partner-callout">
+                  <p class="pc-label">いま力を入れている取り組み</p>
+                  <h3 class="serif">販売パートナー<br />野菜を売る副業</h3>
+                  <p class="pc-desc">移動パン屋のような形です。<strong>当社の野菜を倉庫まで取りに来て、自分のやり方で売りに行く</strong>仕組みです。移動販売、自宅前での販売、マルシェへの出店、配達など、売り方は自由です。まだ取り組むところが少ない事業で、当社としてこれから強く広げていきたいと考えています。</p>
+                  <a class="btn btn-light" href="https://muse.ai/s/fan-mai-patona-zhuan-yong-pezi-vj6xqp3xexosxpxp/9QCphYUBwfXvx1dku2Y2elTjToTWHBUJIAUl5I6GsW8" target="_blank" rel="noopener">販売パートナーの詳細を見る ↗</a>
+                </div>
               </article>
               <article class="way">
                 <h2 class="way-word serif">つなぐ</h2>
@@ -756,6 +781,21 @@
                   <a href="mailto:feelnext.llc@gmail.com">お問い合わせ：feelnext.llc@gmail.com</a>
                 </div>
               </article>
+            </div>
+
+            <!-- Sales partner: featured business -->
+            <div class="partner-feature" id="sales-partner">
+              <p class="pf-label">SALES PARTNER — いま力を入れている取り組み</p>
+              <h3 class="serif">販売パートナー<br />野菜を、自分のやり方で売る副業</h3>
+              <p>移動パン屋のような形です。<strong>当社の野菜を倉庫まで取りに来ていただき、受け取った野菜を、ご自身のやり方で売りに行く</strong>仕組みです。副業として取り組んでいただけます。</p>
+              <p>売り方は自由です。場所や方法を決めて、自分のペースで販売できます。この形で野菜を売る取り組みは、まだ行っているところが少なく、当社として力を入れて広げていきたい事業です。具体的な仕組みや始め方は、専用ページにまとめています。</p>
+              <ul class="partner-ways" aria-label="売り方の例">
+                <li>移動販売</li>
+                <li>自宅前での販売</li>
+                <li>マルシェへの出店</li>
+                <li>配達</li>
+              </ul>
+              <a class="btn btn-light" href="https://muse.ai/s/fan-mai-patona-zhuan-yong-pezi-vj6xqp3xexosxpxp/9QCphYUBwfXvx1dku2Y2elTjToTWHBUJIAUl5I6GsW8" target="_blank" rel="noopener">販売パートナー専用ページを見る ↗</a>
             </div>
 
             <!-- Tsunagu: outreach & consultation desk (includes 求人サポート / 遊休資源マッチング) -->
