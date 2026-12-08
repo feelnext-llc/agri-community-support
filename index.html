@@ -108,6 +108,12 @@
       header.site.on-light nav.top a.cta:hover { background: var(--bg-tint); }
       @media (prefers-color-scheme: dark) { header.site.on-light nav.top a.cta { color: var(--green-bright); border-color: var(--green-bright); } }
       @media (max-width: 820px) { nav.top a:not(.cta) { display: none; } }
+      @media (max-width: 640px) {
+        .site-inner { flex-wrap: wrap; row-gap: 6px; padding-left: 18px; padding-right: 18px; }
+        .brand { min-width: 0; }
+        nav.top { flex: none; margin-left: auto; }
+        nav.top a.cta { margin-left: 0; padding: 8px 14px; font-size: 13px; }
+      }
 
       /* Hero — one line only */
       .hero { position: relative; color: #f4f1e6; }
@@ -686,6 +692,7 @@
                 <div class="biz-links">
                   <a class="ext" href="https://muse.ai/s/rihurekuteibiteilp-cm6xnxwxh75djxi/YXiY7JehGoOx8mXslizXG650NILbJeZW0acQsQPsLwU" target="_blank" rel="noopener">リフレクティビティのご案内</a>
                   <a class="ext" href="corporate-plan.html">法人・団体プラン</a>
+                  <a class="ext" href="https://mosh.jp/products/6f842327-9238-4602-b597-97f90a447b6c" target="_blank" rel="noopener">MOSHで申し込む</a>
                 </div>
               </article>
 
