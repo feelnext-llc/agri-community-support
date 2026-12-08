@@ -1,9 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://feelnextllc-farmersales.github.io/nouka-hanbai-lp/</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://feelnext-llc.github.io/agri-community-support/</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://feelnext-llc.github.io/agri-community-support/partner.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://feelnext-llc.github.io/agri-community-support/corporate-plan.html</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
 </urlset>
