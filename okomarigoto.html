@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>信州アグリコミュニティサポート お困りごと相談センター</title>
+<style>
+  :root{
+    --bg:#f6f1e6;
+    --bg-soft:#efe8d8;
+    --surface:#fffdf7;
+    --surface-2:#fbf7ec;
+    --ink:#2b2a24;
+    --ink-2:#5c574a;
+    --ink-3:#8a8371;
+    --line:#ddd3ba;
+    --line-strong:#c9bc98;
+    --accent:#3f5d45;
+    --accent-ink:#ffffff;
+    --accent-soft:#e6ecdf;
+    --gold:#9a7b3f;
+    --gold-soft:#f1e7cf;
+    --warn-bg:#f7ecd2;
+    --radius:14px;
+    --bottom-padding:0px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#1d1f1a;
+      --bg-soft:#24261f;
+      --surface:#2a2c25;
+      --surface-2:#25271f;
+      --ink:#ece7d8;
+      --ink-2:#c9c2ae;
+      --ink-3:#9a947f;
+      --line:#3f4036;
+      --line-strong:#5a5947;
+      --accent:#8fb996;
+      --accent-ink:#1d241e;
+      --accent-soft:#2e3a2f;
+      --gold:#c9a86a;
+      --gold-soft:#3a3323;
+      --warn-bg:#38321f;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif;
+    line-height:1.85;
+    font-size:16px;
+    padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
+  }
+  button,[role="button"],select,summary{ min-height:2.25rem; }
+  a{color:var(--accent)}
+  .wrap{max-width:780px;margin:0 auto;padding:0 20px}
+  .serif{font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Hiragino Mincho Pro",serif}
+
+  /* ---------- hero ---------- */
+  .hero{
+    background:
+      radial-gradient(600px 220px at 85% -40px, var(--gold-soft), transparent 70%),
+      linear-gradient(var(--bg-soft), var(--bg));
+    border-bottom:1px solid var(--line);
+    padding:44px 0 36px;
+  }
+  .org{
+    font-size:12.5px;letter-spacing:.14em;color:var(--ink-2);
+    display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  }
+  .org::after{content:"";flex:1;height:1px;background:var(--line-strong);min-width:40px}
+  .hero h1{
+    font-family:"Hiragino Mincho ProN","Yu Mincho",serif;
+    font-weight:600;
+    font-size:clamp(30px,7.4vw,44px);
+    line-height:1.35;
+    margin:18px 0 6px;
+    letter-spacing:.02em;
+  }
+  .hero h1 .small{display:block;font-size:.52em;letter-spacing:.08em;color:var(--ink-2);margin-bottom:6px}
+  .hero .lead{font-size:17px;color:var(--ink);margin:16px 0 0;max-width:34em}
+  .hero .lead strong{color:var(--accent);font-weight:700}
+  .hero-meta{
+    display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;
+  }
+  .hero-meta span{
+    font-size:13px;border:1px solid var(--line-strong);border-radius:999px;
+    padding:6px 12px;background:var(--surface);color:var(--ink-2);
+  }
+  .price-band{
+    margin-top:26px;background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);padding:18px 18px 16px;
+    display:flex;gap:16px;align-items:center;flex-wrap:wrap;
+  }
+  .price-band .yen{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:34px;line-height:1;color:var(--ink);white-space:nowrap}
+  .price-band .yen small{font-size:14px;color:var(--ink-2)}
+  .price-band p{margin:0;font-size:13.5px;color:var(--ink-2);flex:1;min-width:200px;line-height:1.7}
+  .btn-row{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    border-radius:999px;padding:10px 20px;font-size:14.5px;font-weight:700;min-height:44px;
+    text-decoration:none;border:1.5px solid var(--accent);
+    background:var(--accent);color:var(--accent-ink);
+    transition:background .15s,filter .15s;
+  }
+  .btn:hover{filter:brightness(1.07)}
+  .btn.ghost{background:transparent;color:var(--accent)}
+  .btn.ghost:hover{background:var(--accent-soft);filter:none}
+  .cta .btn-row{justify-content:center}
+  .row-link{display:inline-block;margin-top:10px;font-size:14px;font-weight:700}
+
+  /* ---------- sections ---------- */
+  section{padding:40px 0 6px}
+  .sec-head{margin-bottom:18px}
+  .sec-head h2{
+    font-family:"Hiragino Mincho ProN","Yu Mincho",serif;
+    font-size:24px;font-weight:600;margin:0 0 6px;line-height:1.5;
+    display:flex;align-items:baseline;gap:12px;
+  }
+  .sec-head h2 .no{font-size:13px;color:var(--gold);letter-spacing:.1em;font-family:"Hiragino Kaku Gothic ProN",sans-serif;font-weight:700}
+  .sec-head p{margin:0;color:var(--ink-2);font-size:15px}
+  .card{
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);padding:20px;
+  }
+  .note{font-size:13.5px;color:var(--ink-2)}
+
+  /* audience */
+  .aud-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media (max-width:560px){.aud-grid{grid-template-columns:1fr}}
+  .aud{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+  .aud h3{margin:0 0 6px;font-size:15.5px}
+  .aud p{margin:0;font-size:14px;color:var(--ink-2);line-height:1.75}
+
+  /* categories */
+  .cats{display:flex;flex-wrap:wrap;gap:8px}
+  .cat{
+    border:1px solid var(--line-strong);background:var(--surface);
+    border-radius:999px;padding:9px 16px;font-size:14.5px;min-height:40px;
+    cursor:pointer;color:var(--ink);font-family:inherit;
+    transition:background .15s,border-color .15s;
+  }
+  .cat:hover{border-color:var(--accent)}
+  .cat[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+  .cat-hint{font-size:13px;color:var(--ink-3);margin-top:10px}
+
+  /* examples */
+  .ex-list{display:grid;gap:14px}
+  .ex{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .ex.hide{display:none}
+  .ex-top{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:10px}
+  .tag{font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent);letter-spacing:.04em}
+  @media (prefers-color-scheme: dark){.tag{color:var(--accent)}}
+  .tag.place{background:var(--gold-soft);color:var(--gold)}
+  .ex h3{margin:0 0 6px;font-size:17px;line-height:1.6}
+  .ex p{margin:0;font-size:14.5px;color:var(--ink-2)}
+  .guide{
+    margin-top:14px;border-top:1px dashed var(--line-strong);padding-top:12px;
+    display:flex;gap:12px;
+  }
+  .guide .face{
+    flex:none;width:38px;height:38px;border-radius:50%;
+    background:var(--gold-soft);color:var(--gold);
+    display:flex;align-items:center;justify-content:center;
+    font-family:"Hiragino Mincho ProN",serif;font-size:16px;font-weight:700;
+  }
+  .guide p{font-size:14px;color:var(--ink)}
+  .guide p b{display:block;font-size:12px;letter-spacing:.08em;color:var(--gold);margin-bottom:2px}
+
+  /* flow */
+  .flow{list-style:none;margin:0;padding:0;position:relative}
+  .flow::before{content:"";position:absolute;left:19px;top:14px;bottom:14px;width:2px;background:var(--line-strong)}
+  .flow li{display:flex;gap:16px;padding:12px 0;position:relative}
+  .flow .step{
+    flex:none;width:40px;height:40px;border-radius:50%;
+    background:var(--accent);color:var(--accent-ink);
+    display:flex;align-items:center;justify-content:center;
+    font-weight:700;font-size:16px;z-index:1;
+    font-family:"Hiragino Mincho ProN",serif;
+  }
+  .flow li:last-child .step{background:var(--gold)}
+  .flow h3{margin:2px 0 4px;font-size:16.5px}
+  .flow p{margin:0;font-size:14.5px;color:var(--ink-2)}
+  .flow .fee-chip{
+    display:inline-block;margin-top:6px;font-size:12.5px;font-weight:700;
+    background:var(--warn-bg);border:1px solid var(--line-strong);
+    padding:3px 10px;border-radius:999px;color:var(--ink);
+  }
+
+  /* pricing */
+  .price-table{display:grid;gap:12px}
+  .prow{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:18px 20px;display:flex;gap:16px;flex-wrap:wrap;align-items:flex-start;
+  }
+  .prow .who{flex:1;min-width:210px}
+  .prow h3{margin:0 0 4px;font-size:16px}
+  .prow p{margin:0;font-size:14px;color:var(--ink-2)}
+  .prow .amt{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:26px;white-space:nowrap;line-height:1.3;text-align:right}
+  .prow .amt small{display:block;font-size:12px;color:var(--ink-3);font-family:"Hiragino Kaku Gothic ProN",sans-serif}
+  .incl{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+  @media (max-width:560px){.incl{grid-template-columns:1fr}}
+  .incl .box{border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;background:var(--surface-2)}
+  .incl h4{margin:0 0 8px;font-size:14.5px}
+  .incl ul{margin:0;padding-left:1.2em;font-size:14px;color:var(--ink-2)}
+  .incl li{margin:3px 0}
+  .exception{
+    margin-top:12px;background:var(--warn-bg);border:1px solid var(--line-strong);
+    border-radius:var(--radius);padding:14px 18px;font-size:14px;
+  }
+  .exception b{color:var(--ink)}
+
+  /* form fields preview */
+  .fields{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media (max-width:560px){.fields{grid-template-columns:1fr}}
+  .field{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:var(--surface)}
+  .field b{display:block;font-size:14px;margin-bottom:2px}
+  .field span{font-size:13px;color:var(--ink-2)}
+  .privacy-line{
+    margin-top:12px;display:flex;gap:10px;align-items:flex-start;
+    font-size:14px;background:var(--accent-soft);border-radius:10px;padding:12px 14px;
+  }
+  .privacy-line svg{flex:none;margin-top:4px}
+
+  /* consult box */
+  .consult{
+    border:1.5px solid var(--accent);border-radius:var(--radius);
+    padding:20px;background:var(--surface);
+  }
+  .consult h3{margin:0 0 8px;font-size:16.5px;color:var(--accent)}
+  .consult p{margin:0;font-size:15px}
+
+  /* faq */
+  details{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    margin-bottom:10px;overflow:hidden;
+  }
+  details summary{
+    cursor:pointer;padding:14px 18px;font-weight:700;font-size:15px;
+    list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;
+  }
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"＋";color:var(--gold);font-weight:400;flex:none}
+  details[open ] summary::after{content:"−"}
+  details .a{padding:0 18px 16px;font-size:14.5px;color:var(--ink-2)}
+
+  /* cta + footer */
+  .cta{
+    margin:44px 0 0;background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);padding:26px 22px;text-align:center;
+  }
+  .cta h2{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;margin:0 0 8px;font-weight:600}
+  .cta p{margin:0 0 16px;font-size:14.5px;color:var(--ink-2)}
+  footer{
+    margin-top:44px;border-top:1px solid var(--line);padding:26px 0 10px;
+    font-size:13px;color:var(--ink-3);
+  }
+  footer .fname{color:var(--ink-2);font-weight:700;font-size:13.5px}
+  footer p{margin:4px 0}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *{transition:none !important}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="org">信州アグリコミュニティサポート</div>
+    <h1><span class="small">信州アグリコミュニティサポート会員のための相談窓口</span>お困りごと相談センター</h1>
+    <p class="lead">
+      信州アグリコミュニティサポートは、会員の困りごとを受け付ける窓口や、情報提供などのサービスをご案内しています。<br>
+      お困りごと相談センターは、<strong>農業に特化した困りごと・相談ごとを、地域で解決する</strong>ための窓口です。困りごとを書き込んでください。内容を整理してご案内し、<strong>地域に届く形</strong>にして、<strong>手伝える人との組み合わせ</strong>をご案内します。解決する側には、地域の事業者さんも含みます。
+    </p>
+    <div class="hero-meta">
+      <span>対象：長野県で農に携わる方（解決側は地域の事業者も含みます）</span>
+      <span>名前・連絡先は公開しません</span>
+    </div>
+    <div class="price-band">
+      <div class="yen">月額 1,000<small> 円（税込）</small></div>
+      <p>信州アグリコミュニティサポート会員になると、困りごと相談センターへの<strong>書き込み放題</strong>（困りごとの整理・掲載・Threads紹介・組み合わせ候補の選択まで）に加え、情報の先行配信、会員の紹介、地域とのつながりが受けられます。手伝える側は無料登録（審査あり）です。</p>
+      <div class="btn-row">
+        <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSeCoYyKZWujIAam7UPvn1r7OLGNG397gNAcsI1iW1zV83WjnA/viewform" target="_blank" rel="noopener">会員になる</a>
+        <a class="btn ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSf-bG2AmbEBARHrS-QhmglA0dW6fvJHyDxp6J7t5HIWw6o4Mg/viewform" target="_blank" rel="noopener">手伝えることを登録する</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- 会員特典 -->
+  <section aria-labelledby="benefit-h">
+    <div class="sec-head">
+      <h2 id="benefit-h"><span class="no">01</span>信州アグリコミュニティサポート会員</h2>
+      <p>月額1,000円（税込）。会員向けの特典は4つの柱です。</p>
+    </div>
+    <div class="aud-grid">
+      <div class="aud">
+        <h3>1. 困りごと相談センター</h3>
+        <p>農業の困りごとを何件でも書き込めます。困りごとの整理、このページへの掲載、Threadsでの紹介、手伝える側との組み合わせ候補の選択まで含みます。</p>
+      </div>
+      <div class="aud">
+        <h3>2. 情報</h3>
+        <p>肥料・資材の補助金、制度の変更、地域の動きなど、農に携わる方に必要な情報を、会員に先に届けます。</p>
+      </div>
+      <div class="aud">
+        <h3>3. 紹介</h3>
+        <p>会員の農作物や商品、取り組みを、ThreadsやInstagramで紹介します。</p>
+      </div>
+      <div class="aud">
+        <h3>4. つながり</h3>
+        <p>人手、販路、加工先、倉庫、機械など、会員同士や地域の事業者さんとの組み合わせをご案内します。</p>
+      </div>
+    </div>
+    <p class="note" style="margin-top:12px">求人サポート、直売所出品サポート、発信の代行など、当社の既存サービスには会員価格をご用意しています。詳しくは受付開始時にご案内します。</p>
+  </section>
+
+  <!-- 対象 -->
+  <section aria-labelledby="aud-h">
+    <div class="sec-head">
+      <h2 id="aud-h"><span class="no">02</span>農に携わる方へ</h2>
+      <p>「どこに相談すればいいか分からない」という段階で大丈夫です。書き込むことが、最初の一歩です。</p>
+    </div>
+    <div class="aud-grid">
+      <div class="aud">
+        <h3>困りごとを書く側（会員）</h3>
+        <p>長野県で農に携わる方——農家さん、農業法人、そして加工・運ぶ・売る・支える仕事の方。月額1,000円の会員になると、農業の困りごとは何件でも書き込めます。</p>
+        <a class="row-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeCoYyKZWujIAam7UPvn1r7OLGNG397gNAcsI1iW1zV83WjnA/viewform" target="_blank" rel="noopener">会員申込フォームへ →</a>
+      </div>
+      <div class="aud">
+        <h3>手伝える側（無料登録）</h3>
+        <p>農に携わる方に限らず、加工・飲食・直売・建築・運送など地域の事業者さんも登録できます。空き倉庫や機械がある方、工事ができる方、加工ができる方など。登録は無料ですが、掲載前に内容の確認を行います（審査あり）。</p>
+        <a class="row-link" href="https://docs.google.com/forms/d/e/1FAIpQLSf-bG2AmbEBARHrS-QhmglA0dW6fvJHyDxp6J7t5HIWw6o4Mg/viewform" target="_blank" rel="noopener">手伝えることの登録フォームへ →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 種類 -->
+  <section aria-labelledby="cat-h">
+    <div class="sec-head">
+      <h2 id="cat-h"><span class="no">03</span>書き込める困りごと</h2>
+      <p>農業に関わる困りごとが中心です。種類を選んで書くだけです。当てはまるものがなければ「その他」で構いません。種類を押すと、下の書き込み例が絞り込めます。</p>
+    </div>
+    <div class="cats" id="cats" role="group" aria-label="困りごとの種類で例を絞り込む">
+      <button type="button" class="cat" data-cat="all" aria-pressed="true">すべて</button>
+      <button type="button" class="cat" data-cat="labor" aria-pressed="false">人手</button>
+      <button type="button" class="cat" data-cat="sales" aria-pressed="false">売り先・仕入れ</button>
+      <button type="button" class="cat" data-cat="direct" aria-pressed="false">直売所出品</button>
+      <button type="button" class="cat" data-cat="pr" aria-pressed="false">発信・集客</button>
+      <button type="button" class="cat" data-cat="office" aria-pressed="false">事務・記録・補助金</button>
+      <button type="button" class="cat" data-cat="machine" aria-pressed="false">機械・車両</button>
+      <button type="button" class="cat" data-cat="place" aria-pressed="false">倉庫・建物・土地</button>
+      <button type="button" class="cat" data-cat="build" aria-pressed="false">建てる・直す</button>
+      <button type="button" class="cat" data-cat="delivery" aria-pressed="false">配送・集荷</button>
+      <button type="button" class="cat" data-cat="process" aria-pressed="false">加工先</button>
+      <button type="button" class="cat" data-cat="other" aria-pressed="false">その他</button>
+    </div>
+    <p class="cat-hint">※ 現在、書き込み例は3件のみ掲載しています。該当する例がない種類もあります。</p>
+  </section>
+
+  <!-- 例 -->
+  <section aria-labelledby="ex-h">
+    <div class="sec-head">
+      <h2 id="ex-h"><span class="no">04</span>書き込みの例</h2>
+      <p>ページに載るのは、市町村と困りごとの内容だけです。お名前と連絡先は公開しません。各例の下には、整理のポイントも添えています。</p>
+    </div>
+    <div class="ex-list" id="exList">
+      <article class="ex" data-cat="labor">
+        <div class="ex-top"><span class="tag place">小諸市</span><span class="tag">野菜農家</span><span class="tag">人手</span></div>
+        <h3>収穫の時期だけ、人手がほしいです</h3>
+        <p>8月から9月にかけて、週に2日ほど、朝の収穫作業を手伝ってくれる方を探しています。経験は問いません。</p>
+        <div class="guide">
+          <div class="face">整</div>
+          <p><b>整理のポイント</b>必要なのは、収穫期だけ来てくれる人です。求人の形に言葉を整えてページに載せ、Threadsでも紹介します。手伝える側の登録と見比べて、合いそうな候補をご案内します。</p>
+        </div>
+      </article>
+
+      <article class="ex" data-cat="sales">
+        <div class="ex-top"><span class="tag place">東御市</span><span class="tag">飲食店</span><span class="tag">売り先・仕入れ</span></div>
+        <h3>地元の野菜を仕入れたいです</h3>
+        <p>週に2回、少量からでも大丈夫な農家さんを探しています。旬のものを中心に、無理のない量で続けられる形が希望です。</p>
+        <div class="guide">
+          <div class="face">整</div>
+          <p><b>整理のポイント</b>少量・週2回という条件なら、近くの農家さんと無理なく組み合わせられそうです。出荷できる品目と時期を登録している農家さんの中から、候補を選んでご案内します。</p>
+        </div>
+      </article>
+
+      <article class="ex" data-cat="build">
+        <div class="ex-top"><span class="tag place">佐久市</span><span class="tag">事業者</span><span class="tag">建てる・直す</span></div>
+        <h3>倉庫を建てたいです</h3>
+        <p>農機具と段ボールを置く場所が足りなくなっています。どこに相談すればいいか分からず、まず話を聞いてほしいです。</p>
+        <div class="guide">
+          <div class="face">整</div>
+          <p><b>ご案内の方向</b>新築の前に、近くの空き倉庫が使えないかもあわせてご案内します。そのうえで建てる話になれば、地域の工務店さんを候補としてご案内します。</p>
+        </div>
+      </article>
+    </div>
+    <p class="note" id="exEmpty" hidden>この種類の書き込み例は、まだ掲載していません。実際の困りごとは、この種類でも書き込めます。</p>
+  </section>
+
+  <!-- 流れ -->
+  <section aria-labelledby="flow-h">
+    <div class="sec-head">
+      <h2 id="flow-h"><span class="no">05</span>ご利用の流れ</h2>
+      <p>サービス内容は、整理・発信・候補の選択と橋渡しまでです。その先の交渉と契約は、当事者同士で進めていただきます。</p>
+    </div>
+    <ol class="flow">
+      <li>
+        <div class="step">1</div>
+        <div>
+          <h3>困りごとを書き込む</h3>
+          <p>市町村、農家か事業者か、困りごとの種類、内容、時期を書きます。項目は少なくしています。お名前と連絡先は、連絡用にだけいただき、公開はしません。</p>
+        </div>
+      </li>
+      <li>
+        <div class="step">2</div>
+        <div>
+          <h3>整理した内容をお返しします</h3>
+          <p>内容を整理し、「本当は何が必要か」「誰と組み合わせればいいか」「次に何をすべきか」をお返しします。言葉も、地域に届く形に整えます。</p>
+        </div>
+      </li>
+      <li>
+        <div class="step">3</div>
+        <div>
+          <h3>ページ掲載とThreads紹介</h3>
+          <p>このページに掲載し、Threads（信州アグリコミュニティサポート）でも紹介します。新しい登録が増えたら、過去の困りごととも見比べ直します。</p>
+        </div>
+      </li>
+      <li>
+        <div class="step">4</div>
+        <div>
+          <h3>マッチング候補の選択</h3>
+          <p>手伝える側の登録と見比べ、合いそうな候補を理由付きでお出しします。候補を出すところまでが、月額料金に含まれます。</p>
+        </div>
+      </li>
+      <li>
+        <div class="step">5</div>
+        <div>
+          <h3>コネクト（連絡先のお渡し）</h3>
+          <p>両方が「話してみたい」となったら、仕事・取引を受ける側にコネクト手数料をお支払いいただき、連絡先をお渡しします。</p>
+          <span class="fee-chip">コネクト手数料 3,000円（候補選択と調整の手数料）</span>
+        </div>
+      </li>
+      <li>
+        <div class="step">6</div>
+        <div>
+          <h3>当事者同士で交渉・契約</h3>
+          <p>条件の交渉、契約、支払いは当事者同士でお願いします。当社は交渉や契約には入りません。成立の保証もいたしません。</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- 料金 -->
+  <section aria-labelledby="price-h">
+    <div class="sec-head">
+      <h2 id="price-h"><span class="no">06</span>料金</h2>
+      <p>入口は全員同じ金額です。農家さんも事業者さんも、建築の相談も、変わりません。</p>
+    </div>
+    <div class="price-table">
+      <div class="prow">
+        <div class="who">
+          <h3>信州アグリコミュニティサポート会員</h3>
+          <p>困りごと相談センターの利用に加え、情報の先行配信、Threads・Instagramでの会員の紹介、地域とのつながりまで含みます。決済はSquareによる毎月の自動引き落としを予定しています。</p>
+          <a class="row-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeCoYyKZWujIAam7UPvn1r7OLGNG397gNAcsI1iW1zV83WjnA/viewform" target="_blank" rel="noopener">会員申込フォームへ →</a>
+        </div>
+        <div class="amt">月額 1,000円<small>税込 ／ 書き込み何件でも</small></div>
+      </div>
+      <div class="prow">
+        <div class="who">
+          <h3>手伝える側 ― 登録</h3>
+          <p>登録・掲載は無料です。ただし誰でも載せられる形にはせず、地域の農家さん・事業者さんであることを確認してから紹介します（審査あり）。</p>
+          <a class="row-link" href="https://docs.google.com/forms/d/e/1FAIpQLSf-bG2AmbEBARHrS-QhmglA0dW6fvJHyDxp6J7t5HIWw6o4Mg/viewform" target="_blank" rel="noopener">手伝えることの登録フォームへ →</a>
+        </div>
+        <div class="amt">無料<small>審査あり</small></div>
+      </div>
+      <div class="prow">
+        <div class="who">
+          <h3>コネクト手数料</h3>
+          <p>候補を選んで、両方の意向を確認し、連絡先をお渡しする調整への手数料です。仕事・取引を受ける側が、連絡先をお渡しする前にお支払いください。決済リンクでその都度お支払いいただく形を予定しています。</p>
+        </div>
+        <div class="amt">1件 3,000円<small>税込 ／ 受ける側が負担</small></div>
+      </div>
+    </div>
+
+    <div class="incl">
+      <div class="box">
+        <h4>月額1,000円に含まれるもの</h4>
+        <ul>
+          <li>困りごとの書き込み（何件でも）</li>
+          <li>困りごとの整理</li>
+          <li>このページへの掲載</li>
+          <li>Threadsでの紹介</li>
+          <li>肥料・資材の補助金や制度の変更など、必要な情報の先行配信</li>
+          <li>会員の農作物・商品・取り組みの紹介（Threads・Instagram）</li>
+          <li>手伝える側との組み合わせ候補の選択</li>
+          <li>両者の意向確認と、連絡の橋渡し</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h4>含まれないもの</h4>
+        <ul>
+          <li>交渉・契約・支払いの調整</li>
+          <li>仕事や取引が成立することの保証</li>
+          <li>取材、納品、事務、現地確認などの実務代行</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="exception">
+      <b>コネクト手数料をいただかないもの：</b>
+      人手の<b>雇用</b>に関するつながりと、<b>不動産の売買・賃貸</b>に関するつながりについては、成立料・手数料はいただきません。これらは候補の紹介までとし、その先は当事者同士で進めていただきます。
+    </div>
+  </section>
+
+  <!-- 書き込み項目 -->
+  <section aria-labelledby="form-h">
+    <div class="sec-head">
+      <h2 id="form-h"><span class="no">07</span>書き込むときの項目</h2>
+      <p>項目は少なくしています。分かる範囲で大丈夫です。</p>
+    </div>
+    <div class="fields">
+      <div class="field"><b>市町村</b><span>例：小諸市、佐久市、東御市</span></div>
+      <div class="field"><b>農家 ／ 事業者</b><span>どちらかをお選びください</span></div>
+      <div class="field"><b>困りごとの種類</b><span>上の11種類から1つ</span></div>
+      <div class="field"><b>内容</b><span>困っていることを、そのままの言葉で</span></div>
+      <div class="field"><b>時期</b><span>いつ頃か、急ぎかどうか</span></div>
+      <div class="field"><b>お名前・連絡先</b><span>連絡用のみ。公開はしません</span></div>
+    </div>
+    <div class="privacy-line">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="1.8"/></svg>
+      <span>公開されるのは<strong>市町村と困りごとの内容だけ</strong>です。お名前・連絡先は、候補との橋渡しのときに、ご本人の了承を得てから相手にお渡しします。</span>
+    </div>
+    <div class="btn-row" style="margin-top:16px">
+      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdIMgYgU935iIBWzl4EfCvh7QlcDKXtmOzQQ_8QD3ctfnqhTw/viewform" target="_blank" rel="noopener">困りごとを書き込む</a>
+    </div>
+  </section>
+
+  <!-- 実務相談 -->
+  <section aria-labelledby="consult-h">
+    <div class="sec-head">
+      <h2 id="consult-h"><span class="no">08</span>直接のお願いについて</h2>
+    </div>
+    <div class="consult">
+      <h3>実務のメニューは設けていません</h3>
+      <p>当社に直接お願いしたいことがあれば、ご相談ください。内容により、別途料金が発生する場合があります。料金がかかる場合は、始める前に必ずお伝えします。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section aria-labelledby="faq-h">
+    <div class="sec-head">
+      <h2 id="faq-h"><span class="no">09</span>よくある質問</h2>
+    </div>
+    <details>
+      <summary>1件だけ試しに書き込むことはできますか？</summary>
+      <div class="a">困りごとの書き込みは会員向けのサービスです。まずは会員申込フォームからお申し込みください。会員になると、困りごとは何件でも書き込めます。手伝える側の登録は、会員でなくても無料でできます。</div>
+    </details>
+    <details>
+      <summary>掲載はどのくらい続きますか？</summary>
+      <div class="a">掲載期間は3か月を目安とし、解決したものは「解決しました」と表示します。期間が過ぎても続ける場合は、書き直して再掲載できます（追加料金はかかりません）。</div>
+    </details>
+    <details>
+      <summary>手伝える側の登録に、なぜ審査があるのですか？</summary>
+      <div class="a">営業だけを目的とした登録が増えると、困りごとを書く側が安心して使えなくなります。地域の農家さん・事業者さんであることと、内容を確認してから掲載します。</div>
+    </details>
+    <details>
+      <summary>コネクト手数料は、誰が・いつ払いますか？</summary>
+      <div class="a">仕事や取引を受ける側が、連絡先をお渡しする前に払います。候補の選択と、両方の意向を確認する調整への手数料です。話した結果、取引にならなくても返金はいたしません。雇用と不動産取引については、この手数料はいただきません。</div>
+    </details>
+    <details>
+      <summary>解約はいつでもできますか？</summary>
+      <div class="a">いつでも解約できます。日割りでの返金はいたしません。解約後は、新しい困りごとの書き込みと候補の選択ができなくなります。</div>
+    </details>
+    <details>
+      <summary>東信以外からも書き込めますか？</summary>
+      <div class="a">相談の受け付け自体は地域を問いませんが、手伝える側との組み合わせや紹介は、東信を中心とした長野県内が対象です。</div>
+    </details>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta">
+    <h2 class="serif">まずは、困りごとを一つ置いていくところから。</h2>
+    <p>お申し込み・書き込み・登録は、それぞれのフォームから受け付けています。<br>月額1,000円・書き込み放題／手伝える側は無料登録（審査あり）</p>
+    <div class="btn-row">
+      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSeCoYyKZWujIAam7UPvn1r7OLGNG397gNAcsI1iW1zV83WjnA/viewform" target="_blank" rel="noopener">会員になる</a>
+      <a class="btn ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSdIMgYgU935iIBWzl4EfCvh7QlcDKXtmOzQQ_8QD3ctfnqhTw/viewform" target="_blank" rel="noopener">困りごとを書き込む</a>
+      <a class="btn ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSf-bG2AmbEBARHrS-QhmglA0dW6fvJHyDxp6J7t5HIWw6o4Mg/viewform" target="_blank" rel="noopener">手伝えることを登録する</a>
+    </div>
+  </div>
+
+  <footer>
+    <p class="fname">信州アグリコミュニティサポート お困りごと相談センター</p>
+    <p>運営：合同会社フィールネクスト（信州アグリコミュニティサポート事業）</p>
+    <p>このページはサービスの見本ページです。料金・内容は正式な受付開始時に、あらためてご案内します。</p>
+  </footer>
+
+</main>
+
+<script>
+(function(){
+  var cats = document.querySelectorAll('#cats .cat');
+  var items = document.querySelectorAll('#exList .ex');
+  var empty = document.getElementById('exEmpty');
+  cats.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      cats.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      var cat = btn.getAttribute('data-cat');
+      var shown = 0;
+      items.forEach(function(it){
+        var match = (cat === 'all' || it.getAttribute('data-cat') === cat);
+        it.classList.toggle('hide', !match);
+        if (match) shown++;
+      });
+      empty.hidden = shown > 0;
+    });
+  });
+})();
+</script>
+</body>
+</html>

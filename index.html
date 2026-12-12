@@ -326,6 +326,14 @@
       .tsunagu-box p:last-of-type { margin-bottom: 22px; }
       @media (max-width: 640px) { .tsunagu-box { padding: 30px 24px; } }
 
+      /* Membership entry (top page) */
+      .member-entry { background: var(--bg-deep); color: var(--on-green); padding: 44px 42px; }
+      .member-entry .me-label { font-size: 12px; letter-spacing: .24em; font-weight: 700; color: var(--on-green-soft); margin: 0 0 14px; }
+      .member-entry h2 { margin: 0 0 10px; font-size: clamp(23px, 3.4vw, 30px); font-weight: 600; letter-spacing: .03em; line-height: 1.5; }
+      .member-entry .me-price { margin: 0 0 16px; font-size: 18px; font-weight: 700; letter-spacing: .06em; color: var(--on-green); }
+      .member-entry p.me-desc { margin: 0 0 24px; font-size: 15.5px; line-height: 2.05; color: var(--on-green-soft); max-width: 760px; }
+      @media (max-width: 640px) { .member-entry { padding: 32px 24px; } .member-entry .btn { width: 100%; } }
+
       /* Flows */
       .flow-block { margin-bottom: 44px; }
       .flow-block:last-child { margin-bottom: 0; }
@@ -498,9 +506,23 @@
                 </div>
                 <ul class="way-links">
                   <li><a href="#/business/tsunagu">発信・相談窓口</a></li>
+                  <li><a class="ext" href="okomarigoto.html">お困りごと相談センター</a></li>
                   <li><a class="ext" href="https://www.threads.net/@shinshu.agri.community.support" target="_blank" rel="noopener">Threads（日々の発信）</a></li>
                 </ul>
               </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Membership: お困りごと相談センター -->
+        <section class="tight" id="membership">
+          <div class="wrap">
+            <div class="member-entry">
+              <p class="me-label">MEMBER — 会員案内</p>
+              <h2 class="serif">信州アグリコミュニティサポート会員</h2>
+              <p class="me-price">月額1,000円</p>
+              <p class="me-desc">農業に特化した困りごと・相談ごとを、地域で解決する窓口です。お困りごと相談センターのご利用、情報提供、紹介、地域とのつながりのご案内を受けられます。</p>
+              <a class="btn btn-light" href="okomarigoto.html">詳しく見る</a>
             </div>
           </div>
         </section>
@@ -805,6 +827,7 @@
               <p>日々の発信は、Threads（信州アグリコミュニティサポート）とInstagramで行っています。畑の様子、地域の農家さんのこと、季節の便りをお届けしています。</p>
               <p><strong>求人サポート</strong>は、畑と働きたい人の間をつなぐ取り組みです。農家さん・農業法人の現場を取材して発信し、働きたい人と畑が出会うきっかけをつくります。<strong>遊休資源マッチング</strong>（使われていない農地や施設と、使いたい人をつなぐ）も、この「つなぐ」の中にあります。出品や販売パートナーのご相談も、こちらで受け付けています。</p>
               <div class="biz-links">
+                <a class="ext" href="okomarigoto.html">お困りごと相談センター</a>
                 <a class="ext" href="https://www.threads.net/@shinshu.agri.community.support" target="_blank" rel="noopener">Threads（日々の発信）</a>
                 <a href="mailto:feelnext.llc@gmail.com">メールで相談する</a>
               </div>
@@ -994,7 +1017,7 @@
         var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
         if (reduced || !("IntersectionObserver" in window)) return;
         var targets = document.querySelectorAll(
-          ".sec-head, .proposal-lead, .way, .story-entry, .company-grid, " +
+          ".sec-head, .proposal-lead, .way, .member-entry, .story-entry, .company-grid, " +
           ".essence-lead, .essence-body, .essence-root, .story-body, .diagram-hub, .chain, " +
           ".biz, .tsunagu-box, .flow-block, .page-head"
         );
