@@ -214,6 +214,79 @@
         .corp-item + .corp-item { border-left: none; padding-left: 0; }
         .corp-item:last-child { border-bottom: none; padding-bottom: 0; }
       }
+      .corp-grid--two { grid-template-columns: 1fr 1fr; }
+      @media (max-width: 900px) { .corp-grid--two { grid-template-columns: 1fr; } }
+
+      /* Private farm — a plane apart: full-bleed deep ground, one vermilion dot,
+         one thin rule, and whitespace doing the differentiating */
+      section#corporate { padding-bottom: 0; }
+      .private-farm-panel {
+        background: #08110c;
+        color: #f2efe4;
+        margin: clamp(128px, 14vw, 184px) calc(50% - 50vw) 0;
+        padding: clamp(124px, 15vw, 204px) 28px clamp(132px, 15vw, 212px);
+        text-align: center;
+      }
+      .biz.private-farm-panel {
+        border-bottom: none;
+        margin: clamp(104px, 12vw, 160px) calc(50% - 50vw);
+        scroll-margin-top: 72px;
+      }
+      .private-farm-panel .pf-dot {
+        width: 6px; height: 6px; border-radius: 50%;
+        background: #a8432c; margin: 0 auto 48px;
+      }
+      .private-farm-panel .pf-label {
+        font-size: 11px; letter-spacing: .62em; text-indent: .62em;
+        font-weight: 500; color: #b9bfae; margin: 0; line-height: 2;
+      }
+      .private-farm-panel .pf-label .pf-label-ja {
+        display: block; margin-top: 14px;
+        font-size: 11.5px; letter-spacing: .5em; text-indent: .5em; color: #9aa48f;
+      }
+      .private-farm-panel .pf-rule {
+        width: 56px; height: 1px; background: rgba(242,239,228,.3);
+        margin: 56px auto 68px;
+      }
+      .private-farm-panel h3 {
+        margin: 0; font-weight: 400; letter-spacing: .1em; text-indent: .1em;
+        font-size: clamp(30px, 8vw, 68px); line-height: 1.78; color: #f2efe4;
+      }
+      .private-farm-panel .pf-lead {
+        margin: clamp(64px, 8vw, 88px) auto 0;
+        font-size: clamp(20px, 2.6vw, 27px);
+        font-weight: 400; line-height: 2.25; letter-spacing: .1em; color: #f2efe4;
+      }
+      .private-farm-panel .pf-desc {
+        margin: 48px auto 0; max-width: 520px;
+        font-size: 14px; line-height: 2.55; letter-spacing: .06em; color: #aeb8a6;
+      }
+      .private-farm-panel .pf-desc + .pf-desc { margin-top: 6px; }
+      .private-farm-panel .pf-meta {
+        margin-top: clamp(72px, 9vw, 96px);
+        display: flex; flex-direction: column; align-items: center; gap: 26px;
+      }
+      .private-farm-panel .pf-note {
+        margin: 0; font-size: 12.5px; letter-spacing: .3em; text-indent: .3em; color: #d8d2bd;
+      }
+      .private-farm-panel .pf-link {
+        display: inline-flex; align-items: center; gap: 10px; min-height: 40px;
+        font-size: 13px; font-weight: 500; letter-spacing: .22em;
+        color: #f2efe4; text-decoration: none;
+        border-bottom: 1px solid rgba(242,239,228,.38); padding-bottom: 5px;
+      }
+      .private-farm-panel .pf-link::after { content: "→"; font-weight: 400; letter-spacing: 0; }
+      .private-farm-panel .pf-link:hover { border-bottom-color: #f2efe4; }
+      @media (max-width: 640px) {
+        .private-farm-panel { padding: 108px 24px 116px; margin-top: 104px; }
+        .biz.private-farm-panel { margin-top: 88px; margin-bottom: 88px; }
+        .private-farm-panel .pf-dot { margin-bottom: 40px; }
+        .private-farm-panel .pf-label { letter-spacing: .48em; text-indent: .48em; }
+        .private-farm-panel .pf-rule { margin: 44px auto 52px; }
+        .private-farm-panel h3 { letter-spacing: .05em; text-indent: .05em; line-height: 1.85; }
+        .private-farm-panel .pf-lead { letter-spacing: .06em; }
+        .private-farm-panel .pf-desc { line-height: 2.45; }
+      }
 
       /* Story entrance (top) */
       .story-entry { text-align: left; }
@@ -713,7 +786,7 @@
               <h2 class="serif">企業様へのご案内</h2>
               <p>畑で過ごす時間と、農作物を売る仕組みを、企業様に向けた三つの提案として用意しています。それぞれ別の枠のご案内です。</p>
             </div>
-            <div class="corp-grid">
+            <div class="corp-grid corp-grid--two">
               <article class="corp-item">
                 <p class="ci-label">福利厚生としてのサービス</p>
                 <h3 class="serif">リフレクティビティ<br />法人プラン・年4回</h3>
@@ -721,14 +794,6 @@
                 <ul class="ci-links">
                   <li><a class="ext" href="https://feelnext-llc.github.io/agri-community-support/corporate-plan.html" target="_blank" rel="noopener">法人プランのご案内</a></li>
                   <li><a class="ext" href="https://muse.ai/s/rihurekuteibiteilp-cm6xnxwxh75djxi/YXiY7JehGoOx8mXslizXG650NILbJeZW0acQsQPsLwU" target="_blank" rel="noopener">リフレクティビティのご案内</a></li>
-                </ul>
-              </article>
-              <article class="corp-item">
-                <p class="ci-label">別枠のご提案</p>
-                <h3 class="serif">プライベートファーム<br />「畑と暮らす」</h3>
-                <p class="ci-desc">リフレクティビティとは別枠の提案です。経営者・役員の方など、忙しい日々を送る方に限定し、洗練さを重視して、アッパー層の方のみを対象としています。個人でご希望の方は、まずご相談ください。</p>
-                <ul class="ci-links">
-                  <li><a href="mailto:feelnext.llc@gmail.com">相談窓口（メール）</a></li>
                 </ul>
               </article>
               <article class="corp-item">
@@ -741,6 +806,18 @@
                 </ul>
               </article>
             </div>
+            <article class="private-farm-panel">
+              <p class="pf-dot" aria-hidden="true"></p>
+              <p class="pf-label">PRIVATE FARM<span class="pf-label-ja">個別のご案内</span></p>
+              <p class="pf-rule" aria-hidden="true"></p>
+              <h3 class="serif">プライベートファーム<br />「畑と暮らす」</h3>
+              <p class="pf-lead serif">忙しい日々の中で、畑の時間が<br />暮らしの一部になるように。</p>
+              <p class="pf-desc">平日に、自分の畑へ来る感覚を、一年通して。<br />個人でご希望の方は、まずご相談ください。</p>
+              <div class="pf-meta">
+                <p class="pf-note">3組限定で、個別にご案内します</p>
+                <a class="pf-link" href="mailto:feelnext.llc@gmail.com">相談窓口（メール）</a>
+              </div>
+            </article>
           </div>
         </section>
 
@@ -864,8 +941,8 @@
         <!-- Essence -->
         <section class="tight" style="padding-top:88px;">
           <div class="wrap-narrow">
-            <p class="essence-lead serif">事業は枝分かれしましたが、本質は一つです。<br />農業と暮らしの「間」をつなぐこと。</p>
-            <p class="essence-body">相手が違うだけで、やっていることは全部同じです。肥料は土と作物の間。集荷場は農家さんと店の間。なからやは作り手と食べる人の間。求人サポートは畑と働きたい人の間。リフレクティビティは、働く人の暮らしと畑の間。間に立って、関わり方を用意する。それが全部の枝に共通しています。</p>
+            <p class="essence-lead serif">事業は枝分かれしましたが、本質は一つです。<br />農業を暮らしの中心に置くこと。<br />それ以外は、日々のことです。</p>
+            <p class="essence-body">相手が違うだけで、やっていることは全部同じです。肥料で土と作物を支え、集荷場で農家さんの農作物を店へ届け、なからやで作り手の見える食財を食べる人へ渡し、求人サポートで働きたい人を畑へ案内し、リフレクティビティで働く人の暮らしに畑の時間を用意する。どれも、農業を暮らしの中心に置くための、日々の仕事です。</p>
             <p class="essence-root serif">そして根っこは、土と微生物です。会社はそこから始まっています。</p>
           </div>
         </section>
@@ -1029,16 +1106,17 @@
                 </div>
               </article>
 
-              <article class="biz" id="private-farm">
-                <div class="biz-head">
-                  <span class="biz-num">別枠</span>
-                  <h3 class="serif">プライベートファーム「畑と暮らす」</h3>
-                  <span class="biz-for">限定のご案内</span>
-                </div>
-                <p class="desc">リフレクティビティとは別枠の提案です。経営者・役員の方など、忙しい日々を送る方に限定し、洗練さを重視して、アッパー層の方のみを対象としています。</p>
-                <p class="desc">個人でご希望の方は、まずご相談ください。ご案内は、相談の窓口から静かに始めます。</p>
-                <div class="biz-links">
-                  <a href="mailto:feelnext.llc@gmail.com">相談窓口（メール）</a>
+              <article class="biz private-farm-panel" id="private-farm">
+                <p class="pf-dot" aria-hidden="true"></p>
+                <p class="pf-label">PRIVATE FARM<span class="pf-label-ja">個別のご案内</span></p>
+                <p class="pf-rule" aria-hidden="true"></p>
+                <h3 class="serif">プライベートファーム<br />「畑と暮らす」</h3>
+                <p class="pf-lead serif">忙しい日々の中で、畑の時間が<br />暮らしの一部になるように。</p>
+                <p class="pf-desc">平日に、自分の畑へ来る感覚を、一年通して。</p>
+                <p class="pf-desc">個人でご希望の方は、まずご相談ください。<br />ご案内は、相談の窓口から静かに始めます。</p>
+                <div class="pf-meta">
+                  <p class="pf-note">3組限定で、個別にご案内します</p>
+                  <a class="pf-link" href="mailto:feelnext.llc@gmail.com">相談窓口（メール）</a>
                 </div>
               </article>
 
@@ -1316,7 +1394,7 @@
         var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
         if (reduced || !("IntersectionObserver" in window)) return;
         var targets = document.querySelectorAll(
-          ".sec-head, .pillars-head, .pillar, .proposal-lead, .way, .corp-item, .member-inline, .story-entry, .company-grid, " +
+          ".sec-head, .pillars-head, .pillar, .proposal-lead, .way, .corp-item, .private-farm-panel, .member-inline, .story-entry, .company-grid, " +
           ".essence-lead, .essence-body, .essence-root, .story-body, .diagram-hub, .chain, " +
           ".biz, .tsunagu-box, .flow-block, .page-head"
         );
