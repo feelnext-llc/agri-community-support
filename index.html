@@ -487,6 +487,31 @@
         .product-banner .pb-body { padding: 20px 4px 18px 20px; }
       }
 
+
+      /* Shizen no Ryugi entrance (head of product banners) */
+      .ryugi-entry {
+        display: block; margin: 0 0 28px; padding: 60px 52px 52px;
+        background: linear-gradient(135deg, #33563f 0%, #26402f 100%);
+        color: #f2efe4; text-decoration: none;
+      }
+      .ryugi-entry:hover .re-go { background: #f2efe4; color: #26402f; }
+      .ryugi-entry:focus-visible { outline: 2px solid var(--green-bright); outline-offset: 3px; }
+      .ryugi-entry .re-label { display: block; font-size: 10.5px; letter-spacing: .34em; font-weight: 500; color: rgba(242,239,228,.72); margin: 0 0 18px; }
+      .ryugi-entry .re-name { display: block; font-size: clamp(40px, 6vw, 58px); font-weight: 500; letter-spacing: .08em; line-height: 1.35; margin: 0 0 14px; }
+      .ryugi-entry .re-line { display: block; font-size: clamp(17px, 2.6vw, 22px); letter-spacing: .12em; line-height: 1.8; margin: 0 0 12px; }
+      .ryugi-entry .re-sub { display: block; font-size: 14px; line-height: 2; color: rgba(242,239,228,.82); margin: 0 0 30px; }
+      .ryugi-entry .re-go {
+        display: inline-flex; align-items: center; gap: 8px;
+        min-height: 48px; padding: 11px 30px;
+        border: 1px solid rgba(242,239,228,.75); border-radius: 999px;
+        font-size: 14px; font-weight: 500; letter-spacing: .1em; line-height: 1.6;
+        transition: background-color .25s ease, color .25s ease;
+      }
+      .ryugi-entry .re-go::after { content: "\2197"; font-weight: 400; }
+      @media (max-width: 760px) {
+        .ryugi-entry { padding: 44px 26px 40px; margin-bottom: 20px; }
+      }
+
       /* Nakaraya entrance card (inside the 売る way) */
       .nakaraya-entry {
         display: block; margin-top: 40px; text-decoration: none;
@@ -692,6 +717,13 @@
         <section class="product-banners" aria-label="肥料・土壌改良資材のご紹介">
           <div class="wrap">
             <p class="sec-label">PRODUCT — 肥料・土壌改良資材</p>
+            <a class="ryugi-entry" href="https://feelnext-llc.github.io/agri-community-support/shizen-no-ryugi.html" target="_blank" rel="noopener">
+              <span class="re-label">SHIZEN NO RYUGI — 資材の考え方</span>
+              <span class="re-name serif">自然の流儀</span>
+              <span class="re-line">古来から変わらない自然の摂理。</span>
+              <span class="re-sub">感じて、受け取って、巡らせる。ソイルスープ、培土MIX、ソイルチャージαの三種です。</span>
+              <span class="re-go">自然の流儀を見る</span>
+            </a>
             <div class="banner-grid">
               <a class="product-banner" href="https://muse.ai/s/pei-tu-mix-lp-cr6xtb8sxi7ki/3xYJozf3kHPFOHenT4aul7uWiG0iRIrTyRUq72eksZk" target="_blank" rel="noopener">
                 <span class="pb-photo">
