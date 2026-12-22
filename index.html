@@ -311,6 +311,18 @@
       #story .story-sign { color: #ffffff; }
       @media (max-width: 720px) { #story { padding: 84px 0 76px; } #story .sec-head { margin-bottom: 48px; } }
 
+
+      #story .story-details { margin-top: 8px; }
+      #story .story-details > summary { list-style: none; cursor: pointer; text-align: center; }
+      #story .story-details > summary::-webkit-details-marker { display: none; }
+      #story .story-open-btn { display: inline-flex; align-items: center; gap: 12px; border: 1px solid rgba(244,241,230,.65); color: #ffffff; padding: 16px 34px; font-size: 14.5px; letter-spacing: .14em; font-weight: 500; }
+      #story .story-open-btn::after { content: "＋"; font-weight: 400; }
+      #story .story-details[open ] .story-open-btn::after { content: "−"; }
+      #story .story-details[open ] > summary { margin-bottom: 56px; }
+      #story .story-details .story-close-label { display: none; }
+      #story .story-details[open ] .story-open-label { display: none; }
+      #story .story-details[open ] .story-close-label { display: inline; }
+
       /* Story entrance (top) */
       .story-entry { text-align: left; }
       .story-entry .se-line { font-size: clamp(23px, 3.4vw, 32px); font-weight: 500; line-height: 1.9; letter-spacing: .05em; margin: 0 0 44px; max-width: 760px; }
@@ -1070,6 +1082,8 @@
               <h2 class="serif">土と微生物から始まった会社</h2>
               <p class="story-byline" style="margin-top:18px;font-size:13px;letter-spacing:.14em;">合同会社フィールネクスト　代表　小林大二</p>
             </div>
+            <details class="story-details">
+              <summary><span class="story-open-btn"><span class="story-open-label">会社のストーリーを読む</span><span class="story-close-label">閉じる</span></span></summary>
             <div class="story-body">
               <p>フィールネクストは微生物の多様性を活用した肥料や土壌改良資材の販売から始まりました。</p>
               <p>資材をお届けするなかで見えてきたのは、作ることの先にある、売ることの難しさでした。良い作物ができても、届く場所がなければ、農家さんの暮らしにはつながりません。そこから、農家さんの販売のお手伝いが始まりました。</p>
@@ -1088,6 +1102,7 @@
               </figure>
               <p class="story-sign serif" style="margin-top:24px;text-align:right;font-size:16px;letter-spacing:.08em;line-height:2;">合同会社フィールネクスト<br />代表　小林大二</p>
             </div>
+            </details>
           </div>
         </section>
 
@@ -1554,6 +1569,19 @@
           });
         }, { threshold: 0.06, rootMargin: "0px 0px -4% 0px" });
         targets.forEach(function (el) { io.observe(el); });
+      })();
+    </script>
+  
+    <script>
+      (function () {
+        function openStoryIfLinked() {
+          if (location.hash.indexOf("/business/story") !== -1) {
+            var d = document.querySelector("#story .story-details");
+            if (d) d.open = true;
+          }
+        }
+        window.addEventListener("hashchange", openStoryIfLinked);
+        openStoryIfLinked();
       })();
     </script>
   </body>
